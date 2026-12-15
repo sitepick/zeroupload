@@ -132,7 +132,7 @@
     btn.type = 'button';
     btn.className = 'pc-dl';
     btn.textContent = '↓';
-    btn.setAttribute('aria-label', ZU.t('download_start') + ' p.' + out.pageNo);
+    btn.setAttribute('aria-label', ZU.t('download_item') + ' p.' + out.pageNo);
     btn.addEventListener('click', function () {
       ZU.download(out.blob, state.name + '-p' + out.pageNo + '.' + ext);
     });
