@@ -178,6 +178,7 @@
     if (mime === 'image/avif' && !ZU.supportsType('image/avif')) return fail(ZU.t('no_avif'));
     ZU.clearError(err);
     ZU.setBusy(button, true, ZU.t('working'));
+    zipBtn.disabled = true;
     var done = 0;
     var used = {};
 
@@ -198,6 +199,8 @@
       });
     }, Promise.resolve()).then(function () {
       ZU.setBusy(button, false);
+      zipBtn.disabled = false;
+      syncZip();
       $('summary').textContent = ZU.t('converted', { n: done });
     });
   });
