@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ja" data-lang="ja">
+<head>
+<meta charset="utf-8">
+<script>window.__errs=[];addEventListener("error",function(e){window.__errs.push((e.message||"error")+" @"+(e.filename||"")+":"+(e.lineno||0))});addEventListener("unhandledrejection",function(e){window.__errs.push("unhandledrejection: "+((e.reason&&e.reason.message)||e.reason))});</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>画像形式の変換：HEIC・WebP・AVIF・SVG・PNG・JPG — ZeroUpload</title>
+<meta name="description" content="HEIC・WebP・AVIF・SVG・PNG・JPG の画像をブラウザでまとめて変換します。形式と品質を選び、元のファイル名のまま 1 枚ずつ、または ZIP でダウンロードできます。">
+<meta name="keywords" content="heic jpg 変換, webp png 変換, avif 変換, svg png, png jpg, 画像 一括 変換, iphone 写真 変換">
+<link rel="canonical" href="https://wjdtjrgus2914-sys.github.io/zeroupload/ja/image-convert.html">
+<link rel="alternate" hreflang="en" href="https://wjdtjrgus2914-sys.github.io/zeroupload/image-convert.html">
+<link rel="alternate" hreflang="fr" href="https://wjdtjrgus2914-sys.github.io/zeroupload/fr/image-convert.html">
+<link rel="alternate" hreflang="de" href="https://wjdtjrgus2914-sys.github.io/zeroupload/de/image-convert.html">
+<link rel="alternate" hreflang="ja" href="https://wjdtjrgus2914-sys.github.io/zeroupload/ja/image-convert.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://wjdtjrgus2914-sys.github.io/zeroupload/zh-hant/image-convert.html">
+<link rel="alternate" hreflang="ko" href="https://wjdtjrgus2914-sys.github.io/zeroupload/ko/image-convert.html">
+<link rel="alternate" hreflang="x-default" href="https://wjdtjrgus2914-sys.github.io/zeroupload/image-convert.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ZeroUpload">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="画像形式の変換：HEIC・WebP・AVIF・SVG・PNG・JPG — ZeroUpload">
+<meta property="og:description" content="HEIC・WebP・AVIF・SVG・PNG・JPG の画像をブラウザでまとめて変換します。形式と品質を選び、元のファイル名のまま 1 枚ずつ、または ZIP でダウンロードできます。">
+<meta property="og:url" content="https://wjdtjrgus2914-sys.github.io/zeroupload/ja/image-convert.html">
+<meta property="og:image" content="https://wjdtjrgus2914-sys.github.io/zeroupload/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#4f46e5">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/favicon.svg">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "SoftwareApplication",
+   "name": "画像形式の変換 — ZeroUpload",
+   "url": "https://wjdtjrgus2914-sys.github.io/zeroupload/ja/image-convert.html",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "Any (web browser)",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "AVIF が選べないことがあるのはなぜ？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "すべてのブラウザが AVIF のエンコードに対応しているわけではありません。ツールが先に確認し、壊れたファイルを作る代わりに WebP か JPG を選ぶよう案内します。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "ファイル名は残りますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "はい。report.heic は report.jpg になります。「output_1」のような名前に変わりません。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "透過部分はどうなりますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "PNG と WebP は透過を保ちます。JPG はできないため、白か黒で塗りつぶすか、ツールの既定（白）に任せてください。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "撮影情報（EXIF）は残りますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "残りません。キャンバス経由で再エンコードするため EXIF と GPS 位置が削除されます。写真を公開共有するときにはむしろ安全です。"
+     }
+    }
+   ]
+  }
+ ]
+}</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1498809733418152" crossorigin="anonymous"></script>
+<script type="application/json" id="zu-i18n">{"reading": "ファイルを読み込んでいます…", "rendering": "{n} ページ中 {i} ページを描画中…", "ready": "準備完了", "pages": "{n} ページ", "files_selected": "{n} 個のファイルを選択中", "failed": "失敗しました：{msg}", "invalid_pdf": "このファイルは PDF として開けませんでした。", "need_file": "先にファイルを選んでください。", "zip": "ZIP を作成中…", "download_start": "ダウンロードを開始しました。", "no_avif": "このブラウザは AVIF で保存できません。WebP か JPG を選んでください。", "bad_range": "ページ範囲を確認してください。1-3, 5 のように入力します。", "range_over": "この PDF は {n} ページしかありません。", "merging": "結合しています…", "merged": "{n} ページの PDF を作成しました。", "splitting": "分割しています…", "rotating": "回転しています…", "creating": "PDF を作成しています…", "heic_fail": "この HEIC 画像は読み込めませんでした。", "unsupported": "対応していないファイル形式です。", "parse_fail": "字幕ファイルとして読み取れませんでした。", "rows": "{n} 行", "copied": "クリップボードにコピーしました。", "copy_fail": "コピーできませんでした。テキストを選択して手動でコピーしてください。", "empty": "まだ変換する内容がありません。ファイルを追加するか貼り付けてください。", "converted": "{n} 枚の画像を変換しました。", "shift": "すべての時間を {s} 秒ずらしました。", "output_ready": "結果を下に表示しました。", "no_entries": "字幕の項目が見つかりませんでした。", "json_error": "JSON エラー：{msg}", "csv_error": "CSV エラー：{msg}", "too_many_pages": "一度に描画するページが多すぎます。範囲を狭めてください。", "done": "完了", "removed": "削除しました。", "working": "処理中…", "invalid_image": "この画像を読み込めませんでした。"}</script>
+</head>
+<body data-assets="../assets/" data-lang="ja" data-slug="image-convert">
+<a class="skip-link" href="#main">本文へ移動</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="./" aria-label="ZeroUpload">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+        <rect x="3" y="3" width="26" height="26" rx="8" fill="url(#g)"/>
+        <path d="M11 20.5V11.5h4.6a4.5 4.5 0 0 1 0 9H11Z" fill="#fff" opacity=".95"/>
+        <circle cx="21" cy="20.5" r="2.2" fill="#a5f3fc"/>
+        <defs><linearGradient id="g" x1="0" y1="0" x2="32" y2="32">
+          <stop stop-color="#4f46e5"/><stop offset="1" stop-color="#06b6d4"/>
+        </linearGradient></defs>
+      </svg>
+      <span class="brand-text">ZeroUpload<span class="brand-sub">ブラウザ内で動くファイルツール</span></span>
+    </a>
+    <nav class="site-nav" aria-label="メインメニュー">
+      <a href="./">ホーム</a><a href="pdf-to-image.html">すべてのツール</a><a href="about.html">運営について</a><a href="privacy.html">プライバシー</a>
+    </nav>
+    <details class="lang-switch">
+      <summary aria-label="言語"><span aria-hidden="true">🌐</span> JA</summary>
+      <ul>
+        <li><a href="../image-convert.html" hreflang="en" lang="en">English</a></li><li><a href="../fr/image-convert.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../de/image-convert.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="image-convert.html" hreflang="ja" lang="ja" aria-current="true">日本語</a></li><li><a href="../zh-hant/image-convert.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="../ko/image-convert.html" hreflang="ko" lang="ko">한국어</a></li>
+      </ul>
+    </details>
+  </div>
+</header>
+<main id="main">
+<section class="tool-hero">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="パンくずリスト">
+      <a href="./">ZeroUpload</a>
+      <span aria-hidden="true">/</span>
+      <span>画像形式の変換</span>
+    </nav>
+    <h1>画像形式の変換</h1>
+    <p class="lead">iPhone の HEIC、ネットで拾った WebP、AVIF、SVG アイコンまで、ローカルでまとめて。</p>
+    <p class="pill pill-sm"><span class="dot" aria-hidden="true"></span>ブラウザ内で実行 · アップロードなし</p>
+  </div>
+</section>
+<section class="section section-tool">
+  <div class="wrap">
+    <div class="app" data-tool="image-convert">
+
+  <div class="dropzone" id="dropzone" tabindex="0" role="button" aria-label="ここに画像をドロップ">
+    <p class="dz-icon" aria-hidden="true">🎨</p>
+    <p class="dz-title">ここに画像をドロップ</p>
+    <p class="dz-hint">HEIC・WebP・AVIF・SVG・PNG・JPG — クリックして選択</p>
+    <input type="file" id="fileInput" accept="image/*,.heic,.heif,.avif,.webp,.svg" multiple hidden>
+  </div>
+  <p class="err" id="err" role="alert" hidden></p>
+  <div class="app-panel" id="panel" hidden>
+    <div class="controls">
+      <label class="field">
+        <span>変換先</span>
+        <select id="target">
+          <option value="image/jpeg" selected>JPG</option>
+          <option value="image/png">PNG</option>
+          <option value="image/webp">WebP</option>
+          <option value="image/avif">AVIF</option>
+          <option value="image/svg+xml">SVG</option>
+        </select>
+      </label>
+      <label class="field" id="qualityField">
+        <span>品質 <output id="qualityOut">90</output></span>
+        <input type="range" id="quality" min="40" max="100" value="90" step="1">
+      </label>
+      <label class="field">
+        <span>透過部分</span>
+        <select id="bg">
+          <option value="#ffffff" selected>白で塗る</option>
+          <option value="#000000">黒で塗る</option>
+          <option value="keep">透過を保つ</option>
+        </select>
+      </label>
+    </div>
+    <p class="hint">SVG 出力は画像を SVG で包む方式です。アイコン作業には便利ですが、写真をベクター化するものではありません。ラスター形式は実際に再エンコードします。</p>
+    <ul class="file-list" id="fileList"></ul>
+    <div class="row row-actions">
+      <button class="btn btn-primary" id="convertBtn" type="button">すべて変換</button>
+      <button class="btn btn-ghost" id="zipBtn" type="button" hidden>すべて ZIP でダウンロード</button>
+      <button class="btn btn-ghost" id="resetBtn" type="button">最初からやり直す</button>
+      <p class="muted" id="summary"></p>
+    </div>
+  </div>
+    </div>
+    <p class="privacy-strip"><span aria-hidden="true">🔒</span> ファイルを読み書きするのはこのタブだけです。受け取るサーバーが存在しません。</p>
+  </div>
+</section>
+<section class="section section-alt">
+  <div class="wrap narrow">
+    <h2>画像を変換する方法</h2>
+    <ol class="steps"><li><span class="step-n">1</span><h3>画像を追加</h3><p>HEIC・HEIF・WebP・AVIF・SVG・PNG・JPG・GIF に対応します。iPhone の写真もスクリーンショットと同じように扱えます。</p></li><li><span class="step-n">2</span><h3>出力形式を選ぶ</h3><p>透過を残すなら PNG、写真を軽くするなら JPG、Web 向けは WebP、ブラウザが対応していれば AVIF がさらに小さくなります。</p></li><li><span class="step-n">3</span><h3>変換して保存</h3><p>ファイル名はそのままに拡張子だけ変わります。1 つずつでも ZIP でも取得できます。</p></li></ol>
+  </div>
+</section>
+<section class="section">
+  <div class="wrap narrow">
+    <h2>よくある質問</h2>
+    <div class="faq"><details class="faq-item"><summary>AVIF が選べないことがあるのはなぜ？</summary><p>すべてのブラウザが AVIF のエンコードに対応しているわけではありません。ツールが先に確認し、壊れたファイルを作る代わりに WebP か JPG を選ぶよう案内します。</p></details><details class="faq-item"><summary>ファイル名は残りますか？</summary><p>はい。report.heic は report.jpg になります。「output_1」のような名前に変わりません。</p></details><details class="faq-item"><summary>透過部分はどうなりますか？</summary><p>PNG と WebP は透過を保ちます。JPG はできないため、白か黒で塗りつぶすか、ツールの既定（白）に任せてください。</p></details><details class="faq-item"><summary>撮影情報（EXIF）は残りますか？</summary><p>残りません。キャンバス経由で再エンコードするため EXIF と GPS 位置が削除されます。写真を公開共有するときにはむしろ安全です。</p></details></div>
+    <h3>ほかのツール</h3>
+    <div class="chips"><a class="chip" href="pdf-to-image.html">PDF → JPG / PNG</a><a class="chip" href="image-to-pdf.html">画像 → PDF</a><a class="chip" href="merge-pdf.html">PDF 結合</a><a class="chip" href="split-pdf.html">PDF 分割</a><a class="chip" href="rotate-pdf.html">PDF 回転</a><a class="chip" href="subtitle-convert.html">字幕の変換・同期</a><a class="chip" href="data-convert.html">JSON ⇄ CSV</a></div>
+  </div>
+</section><script src="../assets/site.js" defer></script>
+<script src="../assets/tools/image-convert.js" defer></script>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <p class="footer-name">ZeroUpload</p>
+      <p class="footer-tag">PDF・画像・字幕・データのツールがブラウザの中で動きます。アップロードなし、登録なし、容量制限なし。</p>
+    </div>
+    <nav aria-label="ツール">
+      <p class="footer-head">ツール</p>
+      <ul><li><a href="pdf-to-image.html">PDF → JPG / PNG</a></li><li><a href="image-to-pdf.html">画像 → PDF</a></li><li><a href="merge-pdf.html">PDF 結合</a></li><li><a href="split-pdf.html">PDF 分割</a></li><li><a href="rotate-pdf.html">PDF 回転</a></li><li><a href="image-convert.html">画像形式の変換</a></li><li><a href="subtitle-convert.html">字幕の変換・同期</a></li><li><a href="data-convert.html">JSON ⇄ CSV</a></li></ul>
+    </nav>
+    <nav aria-label="サイト">
+      <p class="footer-head">サイト</p>
+      <ul><li><a href="about.html">運営について</a></li><li><a href="privacy.html">プライバシーポリシー</a></li><li><a href="terms.html">利用規約</a></li><li><a href="contact.html">お問い合わせ</a></li></ul>
+    </nav>
+  </div>
+  <div class="wrap footer-bottom">
+    <p>© 2026 ZeroUpload. All rights reserved.</p>
+    <p class="footer-claim">ファイルは端末の外に出ません。</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ja" data-lang="ja">
+<head>
+<meta charset="utf-8">
+<script>window.__errs=[];addEventListener("error",function(e){window.__errs.push((e.message||"error")+" @"+(e.filename||"")+":"+(e.lineno||0))});addEventListener("unhandledrejection",function(e){window.__errs.push("unhandledrejection: "+((e.reason&&e.reason.message)||e.reason))});</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PDF → JPG / PNG 変換（アップロードなし）— ZeroUpload</title>
+<meta name="description" content="PDF の各ページをブラウザで JPG または PNG 画像に変換します。1×・2×・3× の解像度を選び、ページごとにプレビューして、1 枚ずつでも ZIP でも保存できます。アップロードも登録も不要です。">
+<meta name="keywords" content="pdf jpg 変換, pdf png 変換, pdf 画像 変換, pdf ページ 画像化, pdf スクリーンショット, 無料 pdf 変換">
+<link rel="canonical" href="https://wjdtjrgus2914-sys.github.io/zeroupload/ja/pdf-to-image.html">
+<link rel="alternate" hreflang="en" href="https://wjdtjrgus2914-sys.github.io/zeroupload/pdf-to-image.html">
+<link rel="alternate" hreflang="fr" href="https://wjdtjrgus2914-sys.github.io/zeroupload/fr/pdf-to-image.html">
+<link rel="alternate" hreflang="de" href="https://wjdtjrgus2914-sys.github.io/zeroupload/de/pdf-to-image.html">
+<link rel="alternate" hreflang="ja" href="https://wjdtjrgus2914-sys.github.io/zeroupload/ja/pdf-to-image.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://wjdtjrgus2914-sys.github.io/zeroupload/zh-hant/pdf-to-image.html">
+<link rel="alternate" hreflang="ko" href="https://wjdtjrgus2914-sys.github.io/zeroupload/ko/pdf-to-image.html">
+<link rel="alternate" hreflang="x-default" href="https://wjdtjrgus2914-sys.github.io/zeroupload/pdf-to-image.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ZeroUpload">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="PDF → JPG / PNG 変換（アップロードなし）— ZeroUpload">
+<meta property="og:description" content="PDF の各ページをブラウザで JPG または PNG 画像に変換します。1×・2×・3× の解像度を選び、ページごとにプレビューして、1 枚ずつでも ZIP でも保存できます。アップロードも登録も不要です。">
+<meta property="og:url" content="https://wjdtjrgus2914-sys.github.io/zeroupload/ja/pdf-to-image.html">
+<meta property="og:image" content="https://wjdtjrgus2914-sys.github.io/zeroupload/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#4f46e5">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/favicon.svg">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "SoftwareApplication",
+   "name": "PDF → JPG / PNG — ZeroUpload",
+   "url": "https://wjdtjrgus2914-sys.github.io/zeroupload/ja/pdf-to-image.html",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "Any (web browser)",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "PDF はアップロードされますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "いいえ。このタブ内の JavaScript 製 PDF エンジンが読み取ります。書類のどのページも通信を通りません。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "解像度はどれを選べばいいですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "2× がおすすめです。文字がくっきりしてファイルサイズも妥当です。印刷や拡大をするスキャン資料は 3×、さっと確認したいだけなら 1× を選んでください。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "ページが真っ白に見えるのはなぜですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "もともと白紙のページもあるほか、JPEG 圧縮が苦手な色空間を使う PDF もあります。PNG で出力すると文字や図形がより忠実に再現されます。"
+     }
+    }
+   ]
+  }
+ ]
+}</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1498809733418152" crossorigin="anonymous"></script>
+<script type="application/json" id="zu-i18n">{"reading": "ファイルを読み込んでいます…", "rendering": "{n} ページ中 {i} ページを描画中…", "ready": "準備完了", "pages": "{n} ページ", "files_selected": "{n} 個のファイルを選択中", "failed": "失敗しました：{msg}", "invalid_pdf": "このファイルは PDF として開けませんでした。", "need_file": "先にファイルを選んでください。", "zip": "ZIP を作成中…", "download_start": "ダウンロードを開始しました。", "no_avif": "このブラウザは AVIF で保存できません。WebP か JPG を選んでください。", "bad_range": "ページ範囲を確認してください。1-3, 5 のように入力します。", "range_over": "この PDF は {n} ページしかありません。", "merging": "結合しています…", "merged": "{n} ページの PDF を作成しました。", "splitting": "分割しています…", "rotating": "回転しています…", "creating": "PDF を作成しています…", "heic_fail": "この HEIC 画像は読み込めませんでした。", "unsupported": "対応していないファイル形式です。", "parse_fail": "字幕ファイルとして読み取れませんでした。", "rows": "{n} 行", "copied": "クリップボードにコピーしました。", "copy_fail": "コピーできませんでした。テキストを選択して手動でコピーしてください。", "empty": "まだ変換する内容がありません。ファイルを追加するか貼り付けてください。", "converted": "{n} 枚の画像を変換しました。", "shift": "すべての時間を {s} 秒ずらしました。", "output_ready": "結果を下に表示しました。", "no_entries": "字幕の項目が見つかりませんでした。", "json_error": "JSON エラー：{msg}", "csv_error": "CSV エラー：{msg}", "too_many_pages": "一度に描画するページが多すぎます。範囲を狭めてください。", "done": "完了", "removed": "削除しました。", "working": "処理中…", "invalid_image": "この画像を読み込めませんでした。"}</script>
+</head>
+<body data-assets="../assets/" data-lang="ja" data-slug="pdf-to-image">
+<a class="skip-link" href="#main">本文へ移動</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="./" aria-label="ZeroUpload">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+        <rect x="3" y="3" width="26" height="26" rx="8" fill="url(#g)"/>
+        <path d="M11 20.5V11.5h4.6a4.5 4.5 0 0 1 0 9H11Z" fill="#fff" opacity=".95"/>
+        <circle cx="21" cy="20.5" r="2.2" fill="#a5f3fc"/>
+        <defs><linearGradient id="g" x1="0" y1="0" x2="32" y2="32">
+          <stop stop-color="#4f46e5"/><stop offset="1" stop-color="#06b6d4"/>
+        </linearGradient></defs>
+      </svg>
+      <span class="brand-text">ZeroUpload<span class="brand-sub">ブラウザ内で動くファイルツール</span></span>
+    </a>
+    <nav class="site-nav" aria-label="メインメニュー">
+      <a href="./">ホーム</a><a href="pdf-to-image.html" aria-current="page">すべてのツール</a><a href="about.html">運営について</a><a href="privacy.html">プライバシー</a>
+    </nav>
+    <details class="lang-switch">
+      <summary aria-label="言語"><span aria-hidden="true">🌐</span> JA</summary>
+      <ul>
+        <li><a href="../pdf-to-image.html" hreflang="en" lang="en">English</a></li><li><a href="../fr/pdf-to-image.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../de/pdf-to-image.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="pdf-to-image.html" hreflang="ja" lang="ja" aria-current="true">日本語</a></li><li><a href="../zh-hant/pdf-to-image.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="../ko/pdf-to-image.html" hreflang="ko" lang="ko">한국어</a></li>
+      </ul>
+    </details>
+  </div>
+</header>
+<main id="main">
+<section class="tool-hero">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="パンくずリスト">
+      <a href="./">ZeroUpload</a>
+      <span aria-hidden="true">/</span>
+      <span>PDF → JPG / PNG</span>
+    </nav>
+    <h1>PDF → JPG / PNG</h1>
+    <p class="lead">ページごとに画像を作成し、選んだ解像度でブラウザが描画します。</p>
+    <p class="pill pill-sm"><span class="dot" aria-hidden="true"></span>ブラウザ内で実行 · アップロードなし</p>
+  </div>
+</section>
+<section class="section section-tool">
+  <div class="wrap">
+    <div class="app" data-tool="pdf-to-image">
+
+  <div class="dropzone" id="dropzone" tabindex="0" role="button" aria-label="ここに PDF をドロップ">
+    <p class="dz-icon" aria-hidden="true">📄</p>
+    <p class="dz-title">ここに PDF をドロップ</p>
+    <p class="dz-hint">またはクリックして選択 — ファイルは端末内に残ります</p>
+    <input type="file" id="fileInput" accept="application/pdf,.pdf" hidden>
+  </div>
+  <p class="err" id="err" role="alert" hidden></p>
+  <div class="app-panel" id="panel" hidden>
+    <div class="row row-top">
+      <p class="file-meta"><strong id="fileName"></strong> <span id="pageCount" class="muted"></span></p>
+      <button class="btn btn-sm btn-ghost" id="resetBtn" type="button">最初からやり直す</button>
+    </div>
+    <div class="controls">
+      <label class="field">
+        <span>画像形式</span>
+        <select id="format">
+          <option value="jpg">JPG</option>
+          <option value="png">PNG</option>
+        </select>
+      </label>
+      <label class="field">
+        <span>解像度</span>
+        <select id="scale">
+          <option value="1">1× (72 DPI)</option>
+          <option value="2" selected>2× (144 DPI)</option>
+          <option value="3">3× (216 DPI)</option>
+        </select>
+      </label>
+      <label class="field" id="qualityField">
+        <span>JPG 品質 <output id="qualityOut">92</output></span>
+        <input type="range" id="quality" min="50" max="100" value="92" step="1">
+      </label>
+    </div>
+    <div class="progress" id="progress" hidden><div class="bar" id="bar"></div><span id="progressText"></span></div>
+    <p class="hint">品質は JPG のみに適用されます。PNG は常に可逆です。</p>
+    <div class="page-grid" id="pageGrid" aria-live="polite"></div>
+    <div class="row row-actions">
+      <button class="btn btn-primary" id="zipBtn" type="button">すべて ZIP でダウンロード</button>
+      <p class="muted" id="summary"></p>
+    </div>
+  </div>
+    </div>
+    <p class="privacy-strip"><span aria-hidden="true">🔒</span> ファイルを読み書きするのはこのタブだけです。受け取るサーバーが存在しません。</p>
+  </div>
+</section>
+<section class="section section-alt">
+  <div class="wrap narrow">
+    <h2>PDF を画像にする方法</h2>
+    <ol class="steps"><li><span class="step-n">1</span><h3>PDF を開く</h3><p>枠に PDF をドラッグするかクリックして選びます。読み込みが終わるとすぐページ数が表示されます。</p></li><li><span class="step-n">2</span><h3>形式と解像度を選ぶ</h3><p>写真や軽いファイルは JPG、はっきりした文字や図表は PNG が向いています。1× は画面サイズ、2× は印刷向け、3× は細部の拡大向けです。</p></li><li><span class="step-n">3</span><h3>ダウンロード</h3><p>必要なページだけ保存するか、「すべて ZIP でダウンロード」で一括取得します。</p></li></ol>
+  </div>
+</section>
+<section class="section">
+  <div class="wrap narrow">
+    <h2>よくある質問</h2>
+    <div class="faq"><details class="faq-item"><summary>PDF はアップロードされますか？</summary><p>いいえ。このタブ内の JavaScript 製 PDF エンジンが読み取ります。書類のどのページも通信を通りません。</p></details><details class="faq-item"><summary>解像度はどれを選べばいいですか？</summary><p>2× がおすすめです。文字がくっきりしてファイルサイズも妥当です。印刷や拡大をするスキャン資料は 3×、さっと確認したいだけなら 1× を選んでください。</p></details><details class="faq-item"><summary>ページが真っ白に見えるのはなぜですか？</summary><p>もともと白紙のページもあるほか、JPEG 圧縮が苦手な色空間を使う PDF もあります。PNG で出力すると文字や図形がより忠実に再現されます。</p></details></div>
+    <h3>ほかのツール</h3>
+    <div class="chips"><a class="chip" href="image-to-pdf.html">画像 → PDF</a><a class="chip" href="merge-pdf.html">PDF 結合</a><a class="chip" href="split-pdf.html">PDF 分割</a><a class="chip" href="rotate-pdf.html">PDF 回転</a><a class="chip" href="image-convert.html">画像形式の変換</a><a class="chip" href="subtitle-convert.html">字幕の変換・同期</a><a class="chip" href="data-convert.html">JSON ⇄ CSV</a></div>
+  </div>
+</section><script src="../assets/site.js" defer></script>
+<script src="../assets/tools/pdf-to-image.js" defer></script>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <p class="footer-name">ZeroUpload</p>
+      <p class="footer-tag">PDF・画像・字幕・データのツールがブラウザの中で動きます。アップロードなし、登録なし、容量制限なし。</p>
+    </div>
+    <nav aria-label="ツール">
+      <p class="footer-head">ツール</p>
+      <ul><li><a href="pdf-to-image.html">PDF → JPG / PNG</a></li><li><a href="image-to-pdf.html">画像 → PDF</a></li><li><a href="merge-pdf.html">PDF 結合</a></li><li><a href="split-pdf.html">PDF 分割</a></li><li><a href="rotate-pdf.html">PDF 回転</a></li><li><a href="image-convert.html">画像形式の変換</a></li><li><a href="subtitle-convert.html">字幕の変換・同期</a></li><li><a href="data-convert.html">JSON ⇄ CSV</a></li></ul>
+    </nav>
+    <nav aria-label="サイト">
+      <p class="footer-head">サイト</p>
+      <ul><li><a href="about.html">運営について</a></li><li><a href="privacy.html">プライバシーポリシー</a></li><li><a href="terms.html">利用規約</a></li><li><a href="contact.html">お問い合わせ</a></li></ul>
+    </nav>
+  </div>
+  <div class="wrap footer-bottom">
+    <p>© 2026 ZeroUpload. All rights reserved.</p>
+    <p class="footer-claim">ファイルは端末の外に出ません。</p>
+  </div>
+</footer>
+</body>
+</html>

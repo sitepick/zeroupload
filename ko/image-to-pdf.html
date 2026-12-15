@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ko" data-lang="ko">
+<head>
+<meta charset="utf-8">
+<script>window.__errs=[];addEventListener("error",function(e){window.__errs.push((e.message||"error")+" @"+(e.filename||"")+":"+(e.lineno||0))});addEventListener("unhandledrejection",function(e){window.__errs.push("unhandledrejection: "+((e.reason&&e.reason.message)||e.reason))});</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>이미지 → PDF 변환 (JPG, PNG, WebP) — ZeroUpload</title>
+<meta name="description" content="JPG·PNG·WebP 이미지를 브라우저에서 하나의 PDF로 묶습니다. 순서 바꾸기, A4·Letter·이미지 맞춤 선택, 여백 설정 후 다운로드. 업로드도 워터마크도 없습니다.">
+<meta name="keywords" content="이미지 pdf 변환, jpg pdf, png pdf, 사진 pdf, webp pdf, 사진 여러장 pdf">
+<link rel="canonical" href="https://wjdtjrgus2914-sys.github.io/zeroupload/ko/image-to-pdf.html">
+<link rel="alternate" hreflang="en" href="https://wjdtjrgus2914-sys.github.io/zeroupload/image-to-pdf.html">
+<link rel="alternate" hreflang="fr" href="https://wjdtjrgus2914-sys.github.io/zeroupload/fr/image-to-pdf.html">
+<link rel="alternate" hreflang="de" href="https://wjdtjrgus2914-sys.github.io/zeroupload/de/image-to-pdf.html">
+<link rel="alternate" hreflang="ja" href="https://wjdtjrgus2914-sys.github.io/zeroupload/ja/image-to-pdf.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://wjdtjrgus2914-sys.github.io/zeroupload/zh-hant/image-to-pdf.html">
+<link rel="alternate" hreflang="ko" href="https://wjdtjrgus2914-sys.github.io/zeroupload/ko/image-to-pdf.html">
+<link rel="alternate" hreflang="x-default" href="https://wjdtjrgus2914-sys.github.io/zeroupload/image-to-pdf.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ZeroUpload">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="이미지 → PDF 변환 (JPG, PNG, WebP) — ZeroUpload">
+<meta property="og:description" content="JPG·PNG·WebP 이미지를 브라우저에서 하나의 PDF로 묶습니다. 순서 바꾸기, A4·Letter·이미지 맞춤 선택, 여백 설정 후 다운로드. 업로드도 워터마크도 없습니다.">
+<meta property="og:url" content="https://wjdtjrgus2914-sys.github.io/zeroupload/ko/image-to-pdf.html">
+<meta property="og:image" content="https://wjdtjrgus2914-sys.github.io/zeroupload/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#4f46e5">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/favicon.svg">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "SoftwareApplication",
+   "name": "이미지 → PDF — ZeroUpload",
+   "url": "https://wjdtjrgus2914-sys.github.io/zeroupload/ko/image-to-pdf.html",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "Any (web browser)",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "사진 화질이 떨어지나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "아니요. JPG·PNG 데이터를 그대로 넣어 재압축하지 않습니다. WebP는 PDF가 직접 담지 못해 PNG로 한 번 변환합니다."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "세로와 가로를 섞을 수 있나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "됩니다. ‘이미지에 맞춤’이면 페이지마다 이미지 모양을 따르고, A4나 Letter면 모든 페이지가 같은 크기이며 이미지는 여백 안에 맞춰 들어갑니다."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "이미지 개수 제한이 있나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "기기 메모리만큼입니다. 요즘 노트북이나 휴대폰이면 사진 100장 정도는 무리 없습니다."
+     }
+    }
+   ]
+  }
+ ]
+}</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1498809733418152" crossorigin="anonymous"></script>
+<script type="application/json" id="zu-i18n">{"reading": "파일을 읽는 중…", "rendering": "{n}페이지 중 {i}페이지 변환 중…", "ready": "준비됨", "pages": "{n}페이지", "files_selected": "{n}개 파일 선택됨", "failed": "실패: {msg}", "invalid_pdf": "이 파일을 PDF로 열 수 없습니다.", "need_file": "먼저 파일을 선택해 주세요.", "zip": "ZIP 만드는 중…", "download_start": "다운로드를 시작했습니다.", "no_avif": "이 브라우저는 AVIF로 저장할 수 없습니다. WebP나 JPG를 선택해 주세요.", "bad_range": "페이지 범위를 확인해 주세요. 1-3, 5 처럼 입력합니다.", "range_over": "이 PDF는 {n}페이지뿐입니다.", "merging": "합치는 중…", "merged": "{n}페이지 PDF를 만들었습니다.", "splitting": "나누는 중…", "rotating": "회전하는 중…", "creating": "PDF 만드는 중…", "heic_fail": "이 HEIC 이미지를 해석할 수 없습니다.", "unsupported": "지원하지 않는 파일 형식입니다.", "parse_fail": "자막 파일 형식이 아닌 것 같습니다.", "rows": "{n}행", "copied": "클립보드에 복사했습니다.", "copy_fail": "복사가 차단되었습니다. 텍스트를 직접 선택해 복사해 주세요.", "empty": "아직 변환할 내용이 없습니다. 파일을 넣거나 붙여넣어 주세요.", "converted": "{n}장 변환 완료.", "shift": "모든 시간을 {s}초 이동했습니다.", "output_ready": "결과가 아래에 준비되었습니다.", "no_entries": "이 텍스트에서 자막 항목을 찾지 못했습니다.", "json_error": "JSON 오류: {msg}", "csv_error": "CSV 오류: {msg}", "too_many_pages": "한 번에 처리할 페이지가 너무 많습니다. 범위를 줄여 주세요.", "done": "완료", "removed": "삭제했습니다.", "working": "처리 중…", "invalid_image": "이 이미지를 읽을 수 없습니다."}</script>
+</head>
+<body data-assets="../assets/" data-lang="ko" data-slug="image-to-pdf">
+<a class="skip-link" href="#main">본문으로 건너뛰기</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="./" aria-label="ZeroUpload">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+        <rect x="3" y="3" width="26" height="26" rx="8" fill="url(#g)"/>
+        <path d="M11 20.5V11.5h4.6a4.5 4.5 0 0 1 0 9H11Z" fill="#fff" opacity=".95"/>
+        <circle cx="21" cy="20.5" r="2.2" fill="#a5f3fc"/>
+        <defs><linearGradient id="g" x1="0" y1="0" x2="32" y2="32">
+          <stop stop-color="#4f46e5"/><stop offset="1" stop-color="#06b6d4"/>
+        </linearGradient></defs>
+      </svg>
+      <span class="brand-text">ZeroUpload<span class="brand-sub">브라우저 로컬 파일 도구</span></span>
+    </a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="./">홈</a><a href="pdf-to-image.html">전체 도구</a><a href="about.html">소개</a><a href="privacy.html">개인정보</a>
+    </nav>
+    <details class="lang-switch">
+      <summary aria-label="언어"><span aria-hidden="true">🌐</span> KO</summary>
+      <ul>
+        <li><a href="../image-to-pdf.html" hreflang="en" lang="en">English</a></li><li><a href="../fr/image-to-pdf.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../de/image-to-pdf.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../ja/image-to-pdf.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="../zh-hant/image-to-pdf.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="image-to-pdf.html" hreflang="ko" lang="ko" aria-current="true">한국어</a></li>
+      </ul>
+    </details>
+  </div>
+</header>
+<main id="main">
+<section class="tool-hero">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="현재 위치">
+      <a href="./">ZeroUpload</a>
+      <span aria-hidden="true">/</span>
+      <span>이미지 → PDF</span>
+    </nav>
+    <h1>이미지 → PDF</h1>
+    <p class="lead">사진을 끌어다 놓고 순서를 정하면 깔끔한 PDF 하나가 나옵니다.</p>
+    <p class="pill pill-sm"><span class="dot" aria-hidden="true"></span>브라우저에서 실행 · 업로드 없음</p>
+  </div>
+</section>
+<section class="section section-tool">
+  <div class="wrap">
+    <div class="app" data-tool="image-to-pdf">
+
+  <div class="dropzone" id="dropzone" tabindex="0" role="button" aria-label="이미지를 여기에 놓으세요">
+    <p class="dz-icon" aria-hidden="true">🖼️</p>
+    <p class="dz-title">이미지를 여기에 놓으세요</p>
+    <p class="dz-hint">JPG, PNG, WebP — 클릭해 선택</p>
+    <input type="file" id="fileInput" accept="image/jpeg,image/png,image/webp,image/heic,image/heif,.heic,.webp,.jpg,.jpeg,.png" multiple hidden>
+  </div>
+  <p class="err" id="err" role="alert" hidden></p>
+  <div class="app-panel" id="panel" hidden>
+    <ul class="file-list" id="fileList"></ul>
+    <div class="controls">
+      <label class="field">
+        <span>용지 크기</span>
+        <select id="pageSize">
+          <option value="a4" selected>A4 (210 × 297 mm)</option>
+          <option value="letter">US Letter (8.5 × 11 in)</option>
+          <option value="fit">이미지에 맞춤</option>
+        </select>
+      </label>
+      <label class="field">
+        <span>여백</span>
+        <select id="margin">
+          <option value="0">0 mm</option>
+          <option value="10" selected>10 mm</option>
+          <option value="20">20 mm</option>
+        </select>
+      </label>
+    </div>
+    <div class="row row-actions">
+      <button class="btn btn-primary" id="createBtn" type="button">PDF 만들기</button>
+      <button class="btn btn-ghost" id="resetBtn" type="button">처음부터</button>
+      <p class="muted" id="summary"></p>
+    </div>
+    <p class="hint">화살표로 순서를 바꾸세요. 첫 번째 파일이 1페이지가 됩니다.</p>
+  </div>
+    </div>
+    <p class="privacy-strip"><span aria-hidden="true">🔒</span> 파일은 이 탭에서만 읽고 씁니다. 파일을 받을 서버 자체가 없습니다.</p>
+  </div>
+</section>
+<section class="section section-alt">
+  <div class="wrap narrow">
+    <h2>이미지로 PDF 만드는 방법</h2>
+    <ol class="steps"><li><span class="step-n">1</span><h3>이미지 추가</h3><p>JPG·PNG·WebP 파일을 필요한 만큼 고르세요. 썸네일로 무엇이 어떤 순서로 들어갔는지 확인할 수 있습니다.</p></li><li><span class="step-n">2</span><h3>순서와 배치</h3><p>위아래 화살표로 페이지 순서를 정한 뒤 A4, Letter, 또는 이미지에 딱 맞는 페이지를 고르세요.</p></li><li><span class="step-n">3</span><h3>PDF 만들기</h3><p>PDF가 브라우저 안에서 조립되어 바로 내려받힙니다.</p></li></ol>
+  </div>
+</section>
+<section class="section">
+  <div class="wrap narrow">
+    <h2>자주 묻는 질문</h2>
+    <div class="faq"><details class="faq-item"><summary>사진 화질이 떨어지나요?</summary><p>아니요. JPG·PNG 데이터를 그대로 넣어 재압축하지 않습니다. WebP는 PDF가 직접 담지 못해 PNG로 한 번 변환합니다.</p></details><details class="faq-item"><summary>세로와 가로를 섞을 수 있나요?</summary><p>됩니다. ‘이미지에 맞춤’이면 페이지마다 이미지 모양을 따르고, A4나 Letter면 모든 페이지가 같은 크기이며 이미지는 여백 안에 맞춰 들어갑니다.</p></details><details class="faq-item"><summary>이미지 개수 제한이 있나요?</summary><p>기기 메모리만큼입니다. 요즘 노트북이나 휴대폰이면 사진 100장 정도는 무리 없습니다.</p></details></div>
+    <h3>다른 도구</h3>
+    <div class="chips"><a class="chip" href="pdf-to-image.html">PDF → JPG / PNG</a><a class="chip" href="merge-pdf.html">PDF 합치기</a><a class="chip" href="split-pdf.html">PDF 분할</a><a class="chip" href="rotate-pdf.html">PDF 회전</a><a class="chip" href="image-convert.html">이미지 포맷 변환</a><a class="chip" href="subtitle-convert.html">자막 변환·싱크</a><a class="chip" href="data-convert.html">JSON ⇄ CSV</a></div>
+  </div>
+</section><script src="../assets/site.js" defer></script>
+<script src="../assets/tools/image-to-pdf.js" defer></script>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <p class="footer-name">ZeroUpload</p>
+      <p class="footer-tag">PDF·이미지·자막·데이터 도구가 브라우저 안에서 실행됩니다. 업로드 없음, 가입 없음, 용량 제한 없음.</p>
+    </div>
+    <nav aria-label="도구">
+      <p class="footer-head">도구</p>
+      <ul><li><a href="pdf-to-image.html">PDF → JPG / PNG</a></li><li><a href="image-to-pdf.html">이미지 → PDF</a></li><li><a href="merge-pdf.html">PDF 합치기</a></li><li><a href="split-pdf.html">PDF 분할</a></li><li><a href="rotate-pdf.html">PDF 회전</a></li><li><a href="image-convert.html">이미지 포맷 변환</a></li><li><a href="subtitle-convert.html">자막 변환·싱크</a></li><li><a href="data-convert.html">JSON ⇄ CSV</a></li></ul>
+    </nav>
+    <nav aria-label="사이트">
+      <p class="footer-head">사이트</p>
+      <ul><li><a href="about.html">사이트 소개</a></li><li><a href="privacy.html">개인정보 처리방침</a></li><li><a href="terms.html">이용약관</a></li><li><a href="contact.html">문의</a></li></ul>
+    </nav>
+  </div>
+  <div class="wrap footer-bottom">
+    <p>© 2026 ZeroUpload. 모든 권리 보유.</p>
+    <p class="footer-claim">파일은 기기를 떠나지 않습니다.</p>
+  </div>
+</footer>
+</body>
+</html>

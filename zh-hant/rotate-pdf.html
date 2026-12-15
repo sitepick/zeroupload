@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-lang="zh-hant">
+<head>
+<meta charset="utf-8">
+<script>window.__errs=[];addEventListener("error",function(e){window.__errs.push((e.message||"error")+" @"+(e.filename||"")+":"+(e.lineno||0))});addEventListener("unhandledrejection",function(e){window.__errs.push("unhandledrejection: "+((e.reason&&e.reason.message)||e.reason))});</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>在瀏覽器旋轉 PDF 頁面（免上傳）— ZeroUpload</title>
+<meta name="description" content="永久旋轉 PDF 90、180 或 270 度 — 全部頁面或你指定的範圍。免上傳、無浮水印、免帳號。">
+<meta name="keywords" content="旋轉 pdf, 轉正 pdf, 修正 pdf 方向, pdf 頁面旋轉, pdf 轉 90 度">
+<link rel="canonical" href="https://wjdtjrgus2914-sys.github.io/zeroupload/zh-hant/rotate-pdf.html">
+<link rel="alternate" hreflang="en" href="https://wjdtjrgus2914-sys.github.io/zeroupload/rotate-pdf.html">
+<link rel="alternate" hreflang="fr" href="https://wjdtjrgus2914-sys.github.io/zeroupload/fr/rotate-pdf.html">
+<link rel="alternate" hreflang="de" href="https://wjdtjrgus2914-sys.github.io/zeroupload/de/rotate-pdf.html">
+<link rel="alternate" hreflang="ja" href="https://wjdtjrgus2914-sys.github.io/zeroupload/ja/rotate-pdf.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://wjdtjrgus2914-sys.github.io/zeroupload/zh-hant/rotate-pdf.html">
+<link rel="alternate" hreflang="ko" href="https://wjdtjrgus2914-sys.github.io/zeroupload/ko/rotate-pdf.html">
+<link rel="alternate" hreflang="x-default" href="https://wjdtjrgus2914-sys.github.io/zeroupload/rotate-pdf.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ZeroUpload">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="在瀏覽器旋轉 PDF 頁面（免上傳）— ZeroUpload">
+<meta property="og:description" content="永久旋轉 PDF 90、180 或 270 度 — 全部頁面或你指定的範圍。免上傳、無浮水印、免帳號。">
+<meta property="og:url" content="https://wjdtjrgus2914-sys.github.io/zeroupload/zh-hant/rotate-pdf.html">
+<meta property="og:image" content="https://wjdtjrgus2914-sys.github.io/zeroupload/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#4f46e5">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/favicon.svg">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "SoftwareApplication",
+   "name": "旋轉 PDF — ZeroUpload",
+   "url": "https://wjdtjrgus2914-sys.github.io/zeroupload/zh-hant/rotate-pdf.html",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "Any (web browser)",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "旋轉是永久的嗎？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "是。頁面會以新的旋轉值重新儲存，因此在任何檢視器與列印時方向都正確。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "可以只轉一頁嗎？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "可以 — 在頁碼欄輸入該頁（例如 2）再套用。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "旋轉會改變檔案大小嗎？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "幾乎不會。只有頁面物件被重寫，原始影像與字型資料仍保持原樣。"
+     }
+    }
+   ]
+  }
+ ]
+}</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1498809733418152" crossorigin="anonymous"></script>
+<script type="application/json" id="zu-i18n">{"reading": "正在讀取檔案…", "rendering": "正在輸出第 {i} / {n} 頁…", "ready": "完成", "pages": "{n} 頁", "files_selected": "已選擇 {n} 個檔案", "failed": "失敗：{msg}", "invalid_pdf": "無法將此檔案開啟為 PDF。", "need_file": "請先選擇檔案。", "zip": "正在建立 ZIP…", "download_start": "已開始下載。", "no_avif": "此瀏覽器無法輸出 AVIF，請改用 WebP 或 JPG。", "bad_range": "請檢查頁碼範圍，例如 1-3, 5。", "range_over": "這份 PDF 只有 {n} 頁。", "merging": "正在合併…", "merged": "已建立 {n} 頁的 PDF。", "splitting": "正在分割…", "rotating": "正在旋轉…", "creating": "正在建立 PDF…", "heic_fail": "無法解碼這張 HEIC 影像。", "unsupported": "不支援的檔案類型。", "parse_fail": "這看起來不是有效的字幕檔。", "rows": "{n} 列", "copied": "已複製到剪貼簿。", "copy_fail": "無法複製 — 請手動選取文字後複製。", "empty": "目前沒有可轉換的內容，請加入或貼上資料。", "converted": "已轉換 {n} 張圖片。", "shift": "所有時間已平移 {s} 秒。", "output_ready": "結果已顯示於下方。", "no_entries": "這段文字裡找不到任何字幕。", "json_error": "JSON 錯誤：{msg}", "csv_error": "CSV 錯誤：{msg}", "too_many_pages": "一次要輸出的頁數太多，請縮小範圍。", "done": "完成", "removed": "已移除。", "working": "處理中…", "invalid_image": "無法讀取這張圖片。"}</script>
+</head>
+<body data-assets="../assets/" data-lang="zh-hant" data-slug="rotate-pdf">
+<a class="skip-link" href="#main">跳至主要內容</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="./" aria-label="ZeroUpload">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+        <rect x="3" y="3" width="26" height="26" rx="8" fill="url(#g)"/>
+        <path d="M11 20.5V11.5h4.6a4.5 4.5 0 0 1 0 9H11Z" fill="#fff" opacity=".95"/>
+        <circle cx="21" cy="20.5" r="2.2" fill="#a5f3fc"/>
+        <defs><linearGradient id="g" x1="0" y1="0" x2="32" y2="32">
+          <stop stop-color="#4f46e5"/><stop offset="1" stop-color="#06b6d4"/>
+        </linearGradient></defs>
+      </svg>
+      <span class="brand-text">ZeroUpload<span class="brand-sub">本機檔案工具</span></span>
+    </a>
+    <nav class="site-nav" aria-label="主要導覽">
+      <a href="./">首頁</a><a href="pdf-to-image.html">所有工具</a><a href="about.html">關於</a><a href="privacy.html">隱私權</a>
+    </nav>
+    <details class="lang-switch">
+      <summary aria-label="語言"><span aria-hidden="true">🌐</span> ZH</summary>
+      <ul>
+        <li><a href="../rotate-pdf.html" hreflang="en" lang="en">English</a></li><li><a href="../fr/rotate-pdf.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../de/rotate-pdf.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../ja/rotate-pdf.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="rotate-pdf.html" hreflang="zh-Hant" lang="zh-Hant" aria-current="true">繁體中文</a></li><li><a href="../ko/rotate-pdf.html" hreflang="ko" lang="ko">한국어</a></li>
+      </ul>
+    </details>
+  </div>
+</header>
+<main id="main">
+<section class="tool-hero">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="導覽路徑">
+      <a href="./">ZeroUpload</a>
+      <span aria-hidden="true">/</span>
+      <span>旋轉 PDF</span>
+    </nav>
+    <h1>旋轉 PDF</h1>
+    <p class="lead">幾秒鐘就把橫躺的掃描檔轉正 — 旋轉會寫進檔案本身。</p>
+    <p class="pill pill-sm"><span class="dot" aria-hidden="true"></span>在瀏覽器內執行 · 完全不上傳</p>
+  </div>
+</section>
+<section class="section section-tool">
+  <div class="wrap">
+    <div class="app" data-tool="rotate-pdf">
+
+  <div class="dropzone" id="dropzone" tabindex="0" role="button" aria-label="將 PDF 拖放到這裡">
+    <p class="dz-icon" aria-hidden="true">🔄</p>
+    <p class="dz-title">將 PDF 拖放到這裡</p>
+    <p class="dz-hint">點擊選擇檔案</p>
+    <input type="file" id="fileInput" accept="application/pdf,.pdf" hidden>
+  </div>
+  <p class="err" id="err" role="alert" hidden></p>
+  <div class="app-panel" id="panel" hidden>
+    <p class="file-meta"><strong id="fileName"></strong> <span id="pageCount" class="muted"></span></p>
+    <div class="controls">
+      <label class="field">
+        <span>旋轉角度</span>
+        <select id="angle">
+          <option value="90" selected>順時針 90°</option>
+          <option value="180">180°</option>
+          <option value="270">270°（逆時針 90°）</option>
+        </select>
+      </label>
+      <label class="field field-wide">
+        <span>頁碼</span>
+        <input type="text" id="range" placeholder="全部頁面" value="" autocomplete="off">
+      </label>
+    </div>
+    <p class="hint">留空表示全部頁面，或輸入例如 1-3, 5。</p>
+    <div class="row row-actions">
+      <button class="btn btn-primary" id="rotateBtn" type="button">旋轉 PDF</button>
+      <button class="btn btn-ghost" id="resetBtn" type="button">重新開始</button>
+      <p class="muted" id="summary"></p>
+    </div>
+    <div class="page-grid page-grid-sm" id="pageGrid" aria-live="polite"></div>
+  </div>
+    </div>
+    <p class="privacy-strip"><span aria-hidden="true">🔒</span> 你的檔案只由這個分頁讀取與寫入，沒有任何伺服器能收到它們。</p>
+  </div>
+</section>
+<section class="section section-alt">
+  <div class="wrap narrow">
+    <h2>如何旋轉 PDF</h2>
+    <ol class="steps"><li><span class="step-n">1</span><h3>開啟 PDF</h3><p>把檔案拖進來，頁數與預覽清單隨即出現。</p></li><li><span class="step-n">2</span><h3>選擇角度</h3><p>順時針 90° 是修正橫躺掃描的常用選項，180° 用於上下顛倒的頁面。</p></li><li><span class="step-n">3</span><h3>套用</h3><p>可旋轉全部頁面，或先輸入範圍。旋轉後的 PDF 立即下載。</p></li></ol>
+  </div>
+</section>
+<section class="section">
+  <div class="wrap narrow">
+    <h2>常見問題</h2>
+    <div class="faq"><details class="faq-item"><summary>旋轉是永久的嗎？</summary><p>是。頁面會以新的旋轉值重新儲存，因此在任何檢視器與列印時方向都正確。</p></details><details class="faq-item"><summary>可以只轉一頁嗎？</summary><p>可以 — 在頁碼欄輸入該頁（例如 2）再套用。</p></details><details class="faq-item"><summary>旋轉會改變檔案大小嗎？</summary><p>幾乎不會。只有頁面物件被重寫，原始影像與字型資料仍保持原樣。</p></details></div>
+    <h3>其他工具</h3>
+    <div class="chips"><a class="chip" href="pdf-to-image.html">PDF 轉 JPG / PNG</a><a class="chip" href="image-to-pdf.html">圖片轉 PDF</a><a class="chip" href="merge-pdf.html">合併 PDF</a><a class="chip" href="split-pdf.html">分割 PDF</a><a class="chip" href="image-convert.html">圖片格式轉換</a><a class="chip" href="subtitle-convert.html">字幕轉換與校時</a><a class="chip" href="data-convert.html">JSON ⇄ CSV</a></div>
+  </div>
+</section><script src="../assets/site.js" defer></script>
+<script src="../assets/tools/rotate-pdf.js" defer></script>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <p class="footer-name">ZeroUpload</p>
+      <p class="footer-tag">在瀏覽器裡運作的 PDF、影像、字幕與資料工具。不上傳、不註冊、無限制。</p>
+    </div>
+    <nav aria-label="工具">
+      <p class="footer-head">工具</p>
+      <ul><li><a href="pdf-to-image.html">PDF 轉 JPG / PNG</a></li><li><a href="image-to-pdf.html">圖片轉 PDF</a></li><li><a href="merge-pdf.html">合併 PDF</a></li><li><a href="split-pdf.html">分割 PDF</a></li><li><a href="rotate-pdf.html">旋轉 PDF</a></li><li><a href="image-convert.html">圖片格式轉換</a></li><li><a href="subtitle-convert.html">字幕轉換與校時</a></li><li><a href="data-convert.html">JSON ⇄ CSV</a></li></ul>
+    </nav>
+    <nav aria-label="網站">
+      <p class="footer-head">網站</p>
+      <ul><li><a href="about.html">關於我們</a></li><li><a href="privacy.html">隱私權政策</a></li><li><a href="terms.html">使用條款</a></li><li><a href="contact.html">聯絡我們</a></li></ul>
+    </nav>
+  </div>
+  <div class="wrap footer-bottom">
+    <p>© 2026 ZeroUpload。保留所有權利。</p>
+    <p class="footer-claim">檔案永遠不離開你的裝置。</p>
+  </div>
+</footer>
+</body>
+</html>

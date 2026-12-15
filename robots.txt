@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /cdn-cgi/
+
+Sitemap: https://wjdtjrgus2914-sys.github.io/zeroupload/sitemap.xml

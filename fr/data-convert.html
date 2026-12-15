@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="fr" data-lang="fr">
+<head>
+<meta charset="utf-8">
+<script>window.__errs=[];addEventListener("error",function(e){window.__errs.push((e.message||"error")+" @"+(e.filename||"")+":"+(e.lineno||0))});addEventListener("unhandledrejection",function(e){window.__errs.push("unhandledrejection: "+((e.reason&&e.reason.message)||e.reason))});</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Convertisseur JSON vers CSV et CSV vers JSON — ZeroUpload</title>
+<meta name="description" content="Convertissez JSON en CSV et CSV en JSON dans votre navigateur, avec validation, mise en forme et séparateurs virgule, point-virgule ou tabulation. Rien n&#x27;est envoyé.">
+<meta name="keywords" content="json en csv, csv en json, convertisseur json, convertisseur csv, formater json, valider json">
+<link rel="canonical" href="https://wjdtjrgus2914-sys.github.io/zeroupload/fr/data-convert.html">
+<link rel="alternate" hreflang="en" href="https://wjdtjrgus2914-sys.github.io/zeroupload/data-convert.html">
+<link rel="alternate" hreflang="fr" href="https://wjdtjrgus2914-sys.github.io/zeroupload/fr/data-convert.html">
+<link rel="alternate" hreflang="de" href="https://wjdtjrgus2914-sys.github.io/zeroupload/de/data-convert.html">
+<link rel="alternate" hreflang="ja" href="https://wjdtjrgus2914-sys.github.io/zeroupload/ja/data-convert.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://wjdtjrgus2914-sys.github.io/zeroupload/zh-hant/data-convert.html">
+<link rel="alternate" hreflang="ko" href="https://wjdtjrgus2914-sys.github.io/zeroupload/ko/data-convert.html">
+<link rel="alternate" hreflang="x-default" href="https://wjdtjrgus2914-sys.github.io/zeroupload/data-convert.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ZeroUpload">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Convertisseur JSON vers CSV et CSV vers JSON — ZeroUpload">
+<meta property="og:description" content="Convertissez JSON en CSV et CSV en JSON dans votre navigateur, avec validation, mise en forme et séparateurs virgule, point-virgule ou tabulation. Rien n&#x27;est envoyé.">
+<meta property="og:url" content="https://wjdtjrgus2914-sys.github.io/zeroupload/fr/data-convert.html">
+<meta property="og:image" content="https://wjdtjrgus2914-sys.github.io/zeroupload/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#4f46e5">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/favicon.svg">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "SoftwareApplication",
+   "name": "JSON ⇄ CSV — ZeroUpload",
+   "url": "https://wjdtjrgus2914-sys.github.io/zeroupload/fr/data-convert.html",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "Any (web browser)",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Quelles structures JSON sont prises en charge ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Un tableau d'objets (la sortie d'API habituelle), un objet unique ou un tableau de tableaux. Les objets imbriqués sont aplatis en clés pointées : {\"a\":{\"b\":1}} devient la colonne a.b."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Peut-on valider sans convertir ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Oui — appuyez sur « Formater et valider » pour obtenir du JSON formaté ou un aperçu CSV, avec un message clair en cas de problème."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Comment sont gérées les virgules dans les valeurs ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Les valeurs contenant le séparateur, des guillemets ou des sauts de ligne sont mises entre guillemets et échappées selon la RFC 4180 : Excel et Google Sheets lisent le fichier correctement."
+     }
+    }
+   ]
+  }
+ ]
+}</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1498809733418152" crossorigin="anonymous"></script>
+<script type="application/json" id="zu-i18n">{"reading": "Lecture du fichier…", "rendering": "Rendu de la page {i} sur {n}…", "ready": "Prêt", "pages": "{n} pages", "files_selected": "{n} fichiers sélectionnés", "failed": "Échec : {msg}", "invalid_pdf": "Ce fichier n'a pas pu être ouvert comme PDF.", "need_file": "Choisissez d'abord un fichier.", "zip": "Création de l'archive ZIP…", "download_start": "Téléchargement lancé.", "no_avif": "Ce navigateur ne sait pas écrire l'AVIF. Choisissez WebP ou JPG.", "bad_range": "Vérifiez les pages — utilisez par exemple 1-3, 5.", "range_over": "Ce PDF ne contient que {n} pages.", "merging": "Fusion en cours…", "merged": "PDF de {n} pages créé.", "splitting": "Découpage en cours…", "rotating": "Rotation en cours…", "creating": "Création du PDF…", "heic_fail": "Cette image HEIC n'a pas pu être décodée.", "unsupported": "Type de fichier non pris en charge.", "parse_fail": "Ce texte ne ressemble pas à un fichier de sous-titres valide.", "rows": "{n} lignes", "copied": "Copié dans le presse-papiers.", "copy_fail": "Copie bloquée — sélectionnez le texte et copiez-le à la main.", "empty": "Rien à convertir pour l'instant — ajoutez ou collez du contenu.", "converted": "{n} images converties.", "shift": "Tous les temps décalés de {s} secondes.", "output_ready": "Résultat prêt ci-dessous.", "no_entries": "Aucun sous-titre trouvé dans ce texte.", "json_error": "Erreur JSON : {msg}", "csv_error": "Erreur CSV : {msg}", "too_many_pages": "Trop de pages à rendre d'un coup — essayez une plage plus courte.", "done": "Terminé", "removed": "Supprimé.", "working": "En cours…", "invalid_image": "Cette image n'a pas pu être lue."}</script>
+</head>
+<body data-assets="../assets/" data-lang="fr" data-slug="data-convert">
+<a class="skip-link" href="#main">Aller au contenu</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="./" aria-label="ZeroUpload">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+        <rect x="3" y="3" width="26" height="26" rx="8" fill="url(#g)"/>
+        <path d="M11 20.5V11.5h4.6a4.5 4.5 0 0 1 0 9H11Z" fill="#fff" opacity=".95"/>
+        <circle cx="21" cy="20.5" r="2.2" fill="#a5f3fc"/>
+        <defs><linearGradient id="g" x1="0" y1="0" x2="32" y2="32">
+          <stop stop-color="#4f46e5"/><stop offset="1" stop-color="#06b6d4"/>
+        </linearGradient></defs>
+      </svg>
+      <span class="brand-text">ZeroUpload<span class="brand-sub">outils de fichiers locaux</span></span>
+    </a>
+    <nav class="site-nav" aria-label="Navigation principale">
+      <a href="./">Accueil</a><a href="pdf-to-image.html">Tous les outils</a><a href="about.html">À propos</a><a href="privacy.html">Confidentialité</a>
+    </nav>
+    <details class="lang-switch">
+      <summary aria-label="Langue"><span aria-hidden="true">🌐</span> FR</summary>
+      <ul>
+        <li><a href="../data-convert.html" hreflang="en" lang="en">English</a></li><li><a href="data-convert.html" hreflang="fr" lang="fr" aria-current="true">Français</a></li><li><a href="../de/data-convert.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../ja/data-convert.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="../zh-hant/data-convert.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="../ko/data-convert.html" hreflang="ko" lang="ko">한국어</a></li>
+      </ul>
+    </details>
+  </div>
+</header>
+<main id="main">
+<section class="tool-hero">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Fil d&#x27;Ariane">
+      <a href="./">ZeroUpload</a>
+      <span aria-hidden="true">/</span>
+      <span>JSON ⇄ CSV</span>
+    </nav>
+    <h1>Convertisseur JSON ⇄ CSV</h1>
+    <p class="lead">Collez des données, obtenez l&#x27;autre format — validé, formaté et prêt à télécharger.</p>
+    <p class="pill pill-sm"><span class="dot" aria-hidden="true"></span>Fonctionne dans votre navigateur · aucun envoi</p>
+  </div>
+</section>
+<section class="section section-tool">
+  <div class="wrap">
+    <div class="app" data-tool="data-convert">
+
+  <div class="dropzone dropzone-compact" id="dropzone" tabindex="0" role="button" aria-label="Déposez un fichier .json ou .csv">
+    <p class="dz-title">Déposez un fichier .json ou .csv</p>
+    <p class="dz-hint">ou collez les données ci-dessous</p>
+    <input type="file" id="fileInput" accept=".json,.csv,.tsv,.txt,application/json,text/csv" hidden>
+  </div>
+  <p class="err" id="err" role="alert" hidden></p>
+  <div class="app-panel" id="panel">
+    <div class="controls">
+      <label class="field">
+        <span>Convertir en</span>
+        <select id="target">
+          <option value="csv" selected>CSV</option>
+          <option value="json">JSON</option>
+        </select>
+      </label>
+      <label class="field">
+        <span>Séparateur CSV</span>
+        <select id="delimiter">
+          <option value="," selected>Virgule ( , )</option>
+          <option value=";">Point-virgule ( ; )</option>
+          <option value="tab">Tabulation</option>
+        </select>
+      </label>
+      <label class="field">
+        <span>Indentation JSON</span>
+        <select id="pretty">
+          <option value="2" selected>2 espaces</option>
+          <option value="0">Minifié</option>
+        </select>
+      </label>
+    </div>
+    <p class="hint">Les objets imbriqués deviennent des colonnes à points ; les tableaux deviennent des cellules séparées par des virgules.</p>
+    <label class="field field-block">
+      <span>Entrée</span>
+      <textarea id="input" rows="10" spellcheck="false" placeholder="Collez du JSON ou du CSV ici…"></textarea>
+    </label>
+    <div class="row row-actions">
+      <button class="btn btn-primary" id="convertBtn" type="button">Convertir</button>
+      <button class="btn btn-ghost" id="formatBtn" type="button">Formater et valider</button>
+      <button class="btn btn-ghost" id="copyBtn" type="button">Copier</button>
+      <button class="btn btn-ghost" id="resetBtn" type="button">Recommencer</button>
+      <p class="muted" id="summary"></p>
+    </div>
+    <label class="field field-block">
+      <span>Résultat</span>
+      <textarea id="output" rows="10" spellcheck="false" readonly></textarea>
+    </label>
+    <div class="row row-actions">
+      <button class="btn btn-primary" id="downloadBtn" type="button" disabled>Télécharger</button>
+    </div>
+  </div>
+    </div>
+    <p class="privacy-strip"><span aria-hidden="true">🔒</span> Vos fichiers sont lus et écrits par cet onglet uniquement. Aucun serveur ne peut les recevoir.</p>
+  </div>
+</section>
+<section class="section section-alt">
+  <div class="wrap narrow">
+    <h2>Comment convertir des formats de données</h2>
+    <ol class="steps"><li><span class="step-n">1</span><h3>Collez ou ouvrez un fichier</h3><p>JSON et CSV sont détectés automatiquement — tableau d&#x27;objets ou ligne d&#x27;en-tête.</p></li><li><span class="step-n">2</span><h3>Réglez les options</h3><p>Choisissez le format cible, le séparateur CSV et l&#x27;indentation souhaitée pour le JSON.</p></li><li><span class="step-n">3</span><h3>Convertissez</h3><p>Les erreurs sont signalées avec leur position, pour corriger la source et recommencer.</p></li></ol>
+  </div>
+</section>
+<section class="section">
+  <div class="wrap narrow">
+    <h2>Questions fréquentes</h2>
+    <div class="faq"><details class="faq-item"><summary>Quelles structures JSON sont prises en charge ?</summary><p>Un tableau d&#x27;objets (la sortie d&#x27;API habituelle), un objet unique ou un tableau de tableaux. Les objets imbriqués sont aplatis en clés pointées : {&quot;a&quot;:{&quot;b&quot;:1}} devient la colonne a.b.</p></details><details class="faq-item"><summary>Peut-on valider sans convertir ?</summary><p>Oui — appuyez sur « Formater et valider » pour obtenir du JSON formaté ou un aperçu CSV, avec un message clair en cas de problème.</p></details><details class="faq-item"><summary>Comment sont gérées les virgules dans les valeurs ?</summary><p>Les valeurs contenant le séparateur, des guillemets ou des sauts de ligne sont mises entre guillemets et échappées selon la RFC 4180 : Excel et Google Sheets lisent le fichier correctement.</p></details></div>
+    <h3>Autres outils</h3>
+    <div class="chips"><a class="chip" href="pdf-to-image.html">PDF vers JPG / PNG</a><a class="chip" href="image-to-pdf.html">Images vers PDF</a><a class="chip" href="merge-pdf.html">Fusionner des PDF</a><a class="chip" href="split-pdf.html">Découper un PDF</a><a class="chip" href="rotate-pdf.html">Pivoter un PDF</a><a class="chip" href="image-convert.html">Convertisseur d&#x27;images</a><a class="chip" href="subtitle-convert.html">Convertisseur de sous-titres</a></div>
+  </div>
+</section><script src="../assets/site.js" defer></script>
+<script src="../assets/tools/data-convert.js" defer></script>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <p class="footer-name">ZeroUpload</p>
+      <p class="footer-tag">Des outils PDF, image, sous-titres et données qui tournent dans votre navigateur. Aucun envoi, aucun compte, aucune limite.</p>
+    </div>
+    <nav aria-label="Outils">
+      <p class="footer-head">Outils</p>
+      <ul><li><a href="pdf-to-image.html">PDF vers JPG / PNG</a></li><li><a href="image-to-pdf.html">Images vers PDF</a></li><li><a href="merge-pdf.html">Fusionner des PDF</a></li><li><a href="split-pdf.html">Découper un PDF</a></li><li><a href="rotate-pdf.html">Pivoter un PDF</a></li><li><a href="image-convert.html">Convertisseur d&#x27;images</a></li><li><a href="subtitle-convert.html">Convertisseur de sous-titres</a></li><li><a href="data-convert.html">JSON ⇄ CSV</a></li></ul>
+    </nav>
+    <nav aria-label="Le site">
+      <p class="footer-head">Le site</p>
+      <ul><li><a href="about.html">À propos</a></li><li><a href="privacy.html">Confidentialité</a></li><li><a href="terms.html">Conditions d&#x27;utilisation</a></li><li><a href="contact.html">Contact</a></li></ul>
+    </nav>
+  </div>
+  <div class="wrap footer-bottom">
+    <p>© 2026 ZeroUpload. Tous droits réservés.</p>
+    <p class="footer-claim">Vos fichiers ne quittent jamais votre appareil.</p>
+  </div>
+</footer>
+</body>
+</html>

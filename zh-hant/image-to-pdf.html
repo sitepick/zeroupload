@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-lang="zh-hant">
+<head>
+<meta charset="utf-8">
+<script>window.__errs=[];addEventListener("error",function(e){window.__errs.push((e.message||"error")+" @"+(e.filename||"")+":"+(e.lineno||0))});addEventListener("unhandledrejection",function(e){window.__errs.push("unhandledrejection: "+((e.reason&&e.reason.message)||e.reason))});</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>圖片轉 PDF（JPG、PNG、WebP）— ZeroUpload</title>
+<meta name="description" content="在瀏覽器裡把 JPG、PNG、WebP 圖片合併成一份 PDF。可調整頁面順序、選擇 A4、Letter 或依圖片尺寸，設定邊界後下載。免上傳、無浮水印。">
+<meta name="keywords" content="圖片轉 pdf, jpg 轉 pdf, png 轉 pdf, 照片轉 pdf, webp 轉 pdf, 多張圖片合成 pdf">
+<link rel="canonical" href="https://wjdtjrgus2914-sys.github.io/zeroupload/zh-hant/image-to-pdf.html">
+<link rel="alternate" hreflang="en" href="https://wjdtjrgus2914-sys.github.io/zeroupload/image-to-pdf.html">
+<link rel="alternate" hreflang="fr" href="https://wjdtjrgus2914-sys.github.io/zeroupload/fr/image-to-pdf.html">
+<link rel="alternate" hreflang="de" href="https://wjdtjrgus2914-sys.github.io/zeroupload/de/image-to-pdf.html">
+<link rel="alternate" hreflang="ja" href="https://wjdtjrgus2914-sys.github.io/zeroupload/ja/image-to-pdf.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://wjdtjrgus2914-sys.github.io/zeroupload/zh-hant/image-to-pdf.html">
+<link rel="alternate" hreflang="ko" href="https://wjdtjrgus2914-sys.github.io/zeroupload/ko/image-to-pdf.html">
+<link rel="alternate" hreflang="x-default" href="https://wjdtjrgus2914-sys.github.io/zeroupload/image-to-pdf.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ZeroUpload">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="圖片轉 PDF（JPG、PNG、WebP）— ZeroUpload">
+<meta property="og:description" content="在瀏覽器裡把 JPG、PNG、WebP 圖片合併成一份 PDF。可調整頁面順序、選擇 A4、Letter 或依圖片尺寸，設定邊界後下載。免上傳、無浮水印。">
+<meta property="og:url" content="https://wjdtjrgus2914-sys.github.io/zeroupload/zh-hant/image-to-pdf.html">
+<meta property="og:image" content="https://wjdtjrgus2914-sys.github.io/zeroupload/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#4f46e5">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/favicon.svg">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "SoftwareApplication",
+   "name": "圖片轉 PDF — ZeroUpload",
+   "url": "https://wjdtjrgus2914-sys.github.io/zeroupload/zh-hant/image-to-pdf.html",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "Any (web browser)",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "照片會失真嗎？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "不會。JPG 與 PNG 資料原樣嵌入，不會重新壓縮。WebP 會先轉成 PNG 一次，因為 PDF 格式無法直接存放 WebP。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "可以混合直式與橫式嗎？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "可以。「依圖片尺寸」時每頁形狀跟著各自的圖片；選 A4 或 Letter 時每頁都是該尺寸，圖片會縮放並置中於邊界內。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "圖片數量有上限嗎？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "只受裝置記憶體限制。一般筆電或手機處理上百張照片通常沒問題。"
+     }
+    }
+   ]
+  }
+ ]
+}</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1498809733418152" crossorigin="anonymous"></script>
+<script type="application/json" id="zu-i18n">{"reading": "正在讀取檔案…", "rendering": "正在輸出第 {i} / {n} 頁…", "ready": "完成", "pages": "{n} 頁", "files_selected": "已選擇 {n} 個檔案", "failed": "失敗：{msg}", "invalid_pdf": "無法將此檔案開啟為 PDF。", "need_file": "請先選擇檔案。", "zip": "正在建立 ZIP…", "download_start": "已開始下載。", "no_avif": "此瀏覽器無法輸出 AVIF，請改用 WebP 或 JPG。", "bad_range": "請檢查頁碼範圍，例如 1-3, 5。", "range_over": "這份 PDF 只有 {n} 頁。", "merging": "正在合併…", "merged": "已建立 {n} 頁的 PDF。", "splitting": "正在分割…", "rotating": "正在旋轉…", "creating": "正在建立 PDF…", "heic_fail": "無法解碼這張 HEIC 影像。", "unsupported": "不支援的檔案類型。", "parse_fail": "這看起來不是有效的字幕檔。", "rows": "{n} 列", "copied": "已複製到剪貼簿。", "copy_fail": "無法複製 — 請手動選取文字後複製。", "empty": "目前沒有可轉換的內容，請加入或貼上資料。", "converted": "已轉換 {n} 張圖片。", "shift": "所有時間已平移 {s} 秒。", "output_ready": "結果已顯示於下方。", "no_entries": "這段文字裡找不到任何字幕。", "json_error": "JSON 錯誤：{msg}", "csv_error": "CSV 錯誤：{msg}", "too_many_pages": "一次要輸出的頁數太多，請縮小範圍。", "done": "完成", "removed": "已移除。", "working": "處理中…", "invalid_image": "無法讀取這張圖片。"}</script>
+</head>
+<body data-assets="../assets/" data-lang="zh-hant" data-slug="image-to-pdf">
+<a class="skip-link" href="#main">跳至主要內容</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="./" aria-label="ZeroUpload">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+        <rect x="3" y="3" width="26" height="26" rx="8" fill="url(#g)"/>
+        <path d="M11 20.5V11.5h4.6a4.5 4.5 0 0 1 0 9H11Z" fill="#fff" opacity=".95"/>
+        <circle cx="21" cy="20.5" r="2.2" fill="#a5f3fc"/>
+        <defs><linearGradient id="g" x1="0" y1="0" x2="32" y2="32">
+          <stop stop-color="#4f46e5"/><stop offset="1" stop-color="#06b6d4"/>
+        </linearGradient></defs>
+      </svg>
+      <span class="brand-text">ZeroUpload<span class="brand-sub">本機檔案工具</span></span>
+    </a>
+    <nav class="site-nav" aria-label="主要導覽">
+      <a href="./">首頁</a><a href="pdf-to-image.html">所有工具</a><a href="about.html">關於</a><a href="privacy.html">隱私權</a>
+    </nav>
+    <details class="lang-switch">
+      <summary aria-label="語言"><span aria-hidden="true">🌐</span> ZH</summary>
+      <ul>
+        <li><a href="../image-to-pdf.html" hreflang="en" lang="en">English</a></li><li><a href="../fr/image-to-pdf.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../de/image-to-pdf.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../ja/image-to-pdf.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="image-to-pdf.html" hreflang="zh-Hant" lang="zh-Hant" aria-current="true">繁體中文</a></li><li><a href="../ko/image-to-pdf.html" hreflang="ko" lang="ko">한국어</a></li>
+      </ul>
+    </details>
+  </div>
+</header>
+<main id="main">
+<section class="tool-hero">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="導覽路徑">
+      <a href="./">ZeroUpload</a>
+      <span aria-hidden="true">/</span>
+      <span>圖片轉 PDF</span>
+    </nav>
+    <h1>圖片轉 PDF</h1>
+    <p class="lead">把照片拖進來、排好順序，就能得到一份乾淨的 PDF。</p>
+    <p class="pill pill-sm"><span class="dot" aria-hidden="true"></span>在瀏覽器內執行 · 完全不上傳</p>
+  </div>
+</section>
+<section class="section section-tool">
+  <div class="wrap">
+    <div class="app" data-tool="image-to-pdf">
+
+  <div class="dropzone" id="dropzone" tabindex="0" role="button" aria-label="將圖片拖放到這裡">
+    <p class="dz-icon" aria-hidden="true">🖼️</p>
+    <p class="dz-title">將圖片拖放到這裡</p>
+    <p class="dz-hint">JPG、PNG 或 WebP — 點擊選擇</p>
+    <input type="file" id="fileInput" accept="image/jpeg,image/png,image/webp,image/heic,image/heif,.heic,.webp,.jpg,.jpeg,.png" multiple hidden>
+  </div>
+  <p class="err" id="err" role="alert" hidden></p>
+  <div class="app-panel" id="panel" hidden>
+    <ul class="file-list" id="fileList"></ul>
+    <div class="controls">
+      <label class="field">
+        <span>頁面尺寸</span>
+        <select id="pageSize">
+          <option value="a4" selected>A4 (210 × 297 mm)</option>
+          <option value="letter">US Letter (8.5 × 11 in)</option>
+          <option value="fit">依圖片尺寸</option>
+        </select>
+      </label>
+      <label class="field">
+        <span>邊界</span>
+        <select id="margin">
+          <option value="0">0 mm</option>
+          <option value="10" selected>10 mm</option>
+          <option value="20">20 mm</option>
+        </select>
+      </label>
+    </div>
+    <div class="row row-actions">
+      <button class="btn btn-primary" id="createBtn" type="button">建立 PDF</button>
+      <button class="btn btn-ghost" id="resetBtn" type="button">重新開始</button>
+      <p class="muted" id="summary"></p>
+    </div>
+    <p class="hint">用箭頭調整頁面順序，第一個檔案會成為第 1 頁。</p>
+  </div>
+    </div>
+    <p class="privacy-strip"><span aria-hidden="true">🔒</span> 你的檔案只由這個分頁讀取與寫入，沒有任何伺服器能收到它們。</p>
+  </div>
+</section>
+<section class="section section-alt">
+  <div class="wrap narrow">
+    <h2>如何用圖片製作 PDF</h2>
+    <ol class="steps"><li><span class="step-n">1</span><h3>加入圖片</h3><p>可一次選擇多個 JPG、PNG 或 WebP 檔案，縮圖會顯示加入了哪些、順序為何。</p></li><li><span class="step-n">2</span><h3>排序與版面</h3><p>用上下箭頭調整頁面順序，再選擇 A4、Letter，或讓每頁依圖片大小裁切。</p></li><li><span class="step-n">3</span><h3>建立 PDF</h3><p>PDF 在你的瀏覽器中組裝完成，並立即以合理的檔名下載。</p></li></ol>
+  </div>
+</section>
+<section class="section">
+  <div class="wrap narrow">
+    <h2>常見問題</h2>
+    <div class="faq"><details class="faq-item"><summary>照片會失真嗎？</summary><p>不會。JPG 與 PNG 資料原樣嵌入，不會重新壓縮。WebP 會先轉成 PNG 一次，因為 PDF 格式無法直接存放 WebP。</p></details><details class="faq-item"><summary>可以混合直式與橫式嗎？</summary><p>可以。「依圖片尺寸」時每頁形狀跟著各自的圖片；選 A4 或 Letter 時每頁都是該尺寸，圖片會縮放並置中於邊界內。</p></details><details class="faq-item"><summary>圖片數量有上限嗎？</summary><p>只受裝置記憶體限制。一般筆電或手機處理上百張照片通常沒問題。</p></details></div>
+    <h3>其他工具</h3>
+    <div class="chips"><a class="chip" href="pdf-to-image.html">PDF 轉 JPG / PNG</a><a class="chip" href="merge-pdf.html">合併 PDF</a><a class="chip" href="split-pdf.html">分割 PDF</a><a class="chip" href="rotate-pdf.html">旋轉 PDF</a><a class="chip" href="image-convert.html">圖片格式轉換</a><a class="chip" href="subtitle-convert.html">字幕轉換與校時</a><a class="chip" href="data-convert.html">JSON ⇄ CSV</a></div>
+  </div>
+</section><script src="../assets/site.js" defer></script>
+<script src="../assets/tools/image-to-pdf.js" defer></script>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <p class="footer-name">ZeroUpload</p>
+      <p class="footer-tag">在瀏覽器裡運作的 PDF、影像、字幕與資料工具。不上傳、不註冊、無限制。</p>
+    </div>
+    <nav aria-label="工具">
+      <p class="footer-head">工具</p>
+      <ul><li><a href="pdf-to-image.html">PDF 轉 JPG / PNG</a></li><li><a href="image-to-pdf.html">圖片轉 PDF</a></li><li><a href="merge-pdf.html">合併 PDF</a></li><li><a href="split-pdf.html">分割 PDF</a></li><li><a href="rotate-pdf.html">旋轉 PDF</a></li><li><a href="image-convert.html">圖片格式轉換</a></li><li><a href="subtitle-convert.html">字幕轉換與校時</a></li><li><a href="data-convert.html">JSON ⇄ CSV</a></li></ul>
+    </nav>
+    <nav aria-label="網站">
+      <p class="footer-head">網站</p>
+      <ul><li><a href="about.html">關於我們</a></li><li><a href="privacy.html">隱私權政策</a></li><li><a href="terms.html">使用條款</a></li><li><a href="contact.html">聯絡我們</a></li></ul>
+    </nav>
+  </div>
+  <div class="wrap footer-bottom">
+    <p>© 2026 ZeroUpload。保留所有權利。</p>
+    <p class="footer-claim">檔案永遠不離開你的裝置。</p>
+  </div>
+</footer>
+</body>
+</html>

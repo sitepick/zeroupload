@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<script>window.__errs=[];addEventListener("error",function(e){window.__errs.push((e.message||"error")+" @"+(e.filename||"")+":"+(e.lineno||0))});addEventListener("unhandledrejection",function(e){window.__errs.push("unhandledrejection: "+((e.reason&&e.reason.message)||e.reason))});</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Subtitle converter: SRT, VTT, TXT and time shift — ZeroUpload</title>
+<meta name="description" content="Convert subtitles between SRT, WebVTT and plain text, and shift every timestamp by any number of seconds or milliseconds. Runs entirely in your browser with no upload.">
+<meta name="keywords" content="srt to vtt, vtt to srt, subtitle converter, subtitle sync, shift subtitles, srt to text">
+<link rel="canonical" href="https://wjdtjrgus2914-sys.github.io/zeroupload/subtitle-convert.html">
+<link rel="alternate" hreflang="en" href="https://wjdtjrgus2914-sys.github.io/zeroupload/subtitle-convert.html">
+<link rel="alternate" hreflang="fr" href="https://wjdtjrgus2914-sys.github.io/zeroupload/fr/subtitle-convert.html">
+<link rel="alternate" hreflang="de" href="https://wjdtjrgus2914-sys.github.io/zeroupload/de/subtitle-convert.html">
+<link rel="alternate" hreflang="ja" href="https://wjdtjrgus2914-sys.github.io/zeroupload/ja/subtitle-convert.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://wjdtjrgus2914-sys.github.io/zeroupload/zh-hant/subtitle-convert.html">
+<link rel="alternate" hreflang="ko" href="https://wjdtjrgus2914-sys.github.io/zeroupload/ko/subtitle-convert.html">
+<link rel="alternate" hreflang="x-default" href="https://wjdtjrgus2914-sys.github.io/zeroupload/subtitle-convert.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ZeroUpload">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Subtitle converter: SRT, VTT, TXT and time shift — ZeroUpload">
+<meta property="og:description" content="Convert subtitles between SRT, WebVTT and plain text, and shift every timestamp by any number of seconds or milliseconds. Runs entirely in your browser with no upload.">
+<meta property="og:url" content="https://wjdtjrgus2914-sys.github.io/zeroupload/subtitle-convert.html">
+<meta property="og:image" content="https://wjdtjrgus2914-sys.github.io/zeroupload/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#4f46e5">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/favicon.svg">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "SoftwareApplication",
+   "name": "Subtitle converter — ZeroUpload",
+   "url": "https://wjdtjrgus2914-sys.github.io/zeroupload/subtitle-convert.html",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "Any (web browser)",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How do I fix subtitles that appear too early?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Enter a positive shift, for example 1.5 to make everything appear one and a half seconds later. A negative value moves the cues earlier."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Are cue numbers and formatting kept?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Cue text and line breaks are kept. SRT cue numbers are regenerated from the top, and VTT NOTE blocks or styling tags are dropped."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which encodings are supported?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "UTF-8 is read directly. Older EUC-KR or Windows-1252 files may show broken characters — save them as UTF-8 first."
+     }
+    }
+   ]
+  }
+ ]
+}</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1498809733418152" crossorigin="anonymous"></script>
+<script type="application/json" id="zu-i18n">{"reading": "Reading file…", "rendering": "Rendering page {i} of {n}…", "ready": "Ready", "pages": "{n} pages", "files_selected": "{n} files selected", "failed": "Failed: {msg}", "invalid_pdf": "This file could not be opened as a PDF.", "need_file": "Choose a file first.", "zip": "Building ZIP…", "download_start": "Download started.", "no_avif": "This browser cannot write AVIF. Choose WebP or JPG instead.", "bad_range": "Check the page range — use numbers and ranges such as 1-3, 5.", "range_over": "This PDF has only {n} pages.", "merging": "Merging…", "merged": "{n}-page PDF created.", "splitting": "Splitting…", "rotating": "Rotating…", "creating": "Creating PDF…", "heic_fail": "This HEIC image could not be decoded.", "unsupported": "Unsupported file type.", "parse_fail": "This does not look like a valid subtitle file.", "rows": "{n} rows", "copied": "Copied to clipboard.", "copy_fail": "Copy blocked — select the text and copy manually.", "empty": "Nothing to convert yet — add or paste some content.", "converted": "{n} images converted.", "shift": "All times shifted by {s} seconds.", "output_ready": "Result ready below.", "no_entries": "No subtitle cues were found in that text.", "json_error": "JSON error: {msg}", "csv_error": "CSV error: {msg}", "too_many_pages": "Too many pages to render at once — try a smaller range.", "done": "Done", "removed": "Removed.", "working": "Working…", "invalid_image": "This image could not be read."}</script>
+</head>
+<body data-assets="assets/" data-lang="en" data-slug="subtitle-convert">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="" aria-label="ZeroUpload">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+        <rect x="3" y="3" width="26" height="26" rx="8" fill="url(#g)"/>
+        <path d="M11 20.5V11.5h4.6a4.5 4.5 0 0 1 0 9H11Z" fill="#fff" opacity=".95"/>
+        <circle cx="21" cy="20.5" r="2.2" fill="#a5f3fc"/>
+        <defs><linearGradient id="g" x1="0" y1="0" x2="32" y2="32">
+          <stop stop-color="#4f46e5"/><stop offset="1" stop-color="#06b6d4"/>
+        </linearGradient></defs>
+      </svg>
+      <span class="brand-text">ZeroUpload<span class="brand-sub">local file tools</span></span>
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="">Home</a><a href="pdf-to-image.html">All tools</a><a href="about.html">About</a><a href="privacy.html">Privacy</a>
+    </nav>
+    <details class="lang-switch">
+      <summary aria-label="Language"><span aria-hidden="true">🌐</span> EN</summary>
+      <ul>
+        <li><a href="subtitle-convert.html" hreflang="en" lang="en" aria-current="true">English</a></li><li><a href="fr/subtitle-convert.html" hreflang="fr" lang="fr">Français</a></li><li><a href="de/subtitle-convert.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="ja/subtitle-convert.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="zh-hant/subtitle-convert.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="ko/subtitle-convert.html" hreflang="ko" lang="ko">한국어</a></li>
+      </ul>
+    </details>
+  </div>
+</header>
+<main id="main">
+<section class="tool-hero">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="">ZeroUpload</a>
+      <span aria-hidden="true">/</span>
+      <span>Subtitle converter</span>
+    </nav>
+    <h1>Subtitle converter &amp; sync shift</h1>
+    <p class="lead">Swap between SRT and VTT, or nudge the whole file forward and back until the timing fits.</p>
+    <p class="pill pill-sm"><span class="dot" aria-hidden="true"></span>Runs in your browser · nothing is uploaded</p>
+  </div>
+</section>
+<section class="section section-tool">
+  <div class="wrap">
+    <div class="app" data-tool="subtitle-convert">
+
+  <div class="dropzone dropzone-compact" id="dropzone" tabindex="0" role="button" aria-label="Drop an .srt or .vtt file">
+    <p class="dz-title">Drop an .srt or .vtt file</p>
+    <p class="dz-hint">or paste the text below</p>
+    <input type="file" id="fileInput" accept=".srt,.vtt,.txt,text/plain" hidden>
+  </div>
+  <p class="err" id="err" role="alert" hidden></p>
+  <div class="app-panel" id="panel">
+    <div class="controls">
+      <label class="field">
+        <span>Output format</span>
+        <select id="target">
+          <option value="srt" selected>SRT</option>
+          <option value="vtt">WebVTT</option>
+          <option value="txt">Plain text</option>
+        </select>
+      </label>
+      <label class="field">
+        <span>Shift (seconds)</span>
+        <input type="number" id="shift" value="0" step="0.1" inputmode="decimal">
+      </label>
+    </div>
+    <p class="hint">Decimals allowed: 0.5 is half a second later, -2 is two seconds earlier.</p>
+    <label class="field field-block">
+      <span>Subtitle text</span>
+      <textarea id="input" rows="10" spellcheck="false" placeholder="1
+00:00:01,000 --> 00:00:03,000
+Hello there."></textarea>
+    </label>
+    <div class="row row-actions">
+      <button class="btn btn-primary" id="convertBtn" type="button">Convert</button>
+      <button class="btn btn-ghost" id="copyBtn" type="button">Copy</button>
+      <button class="btn btn-ghost" id="resetBtn" type="button">Start over</button>
+      <p class="muted" id="summary"></p>
+    </div>
+    <label class="field field-block">
+      <span>Result</span>
+      <textarea id="output" rows="10" spellcheck="false" readonly></textarea>
+    </label>
+    <div class="row row-actions">
+      <button class="btn btn-primary" id="downloadBtn" type="button" disabled>Download</button>
+    </div>
+  </div>
+    </div>
+    <p class="privacy-strip"><span aria-hidden="true">🔒</span> Your files are read and written by this browser tab only. There is no server that could receive them.</p>
+  </div>
+</section>
+<section class="section section-alt">
+  <div class="wrap narrow">
+    <h2>How to convert subtitles</h2>
+    <ol class="steps"><li><span class="step-n">1</span><h3>Load the subtitles</h3><p>Paste the file contents or choose an .srt, .vtt or .txt file. The format is detected automatically.</p></li><li><span class="step-n">2</span><h3>Choose the output</h3><p>SRT for most players and editing tools, VTT for the web, TXT when you only need the dialogue.</p></li><li><span class="step-n">3</span><h3>Shift if needed</h3><p>Enter a number of seconds to move every cue — negative to move them earlier — then download.</p></li></ol>
+  </div>
+</section>
+<section class="section">
+  <div class="wrap narrow">
+    <h2>Frequently asked questions</h2>
+    <div class="faq"><details class="faq-item"><summary>How do I fix subtitles that appear too early?</summary><p>Enter a positive shift, for example 1.5 to make everything appear one and a half seconds later. A negative value moves the cues earlier.</p></details><details class="faq-item"><summary>Are cue numbers and formatting kept?</summary><p>Cue text and line breaks are kept. SRT cue numbers are regenerated from the top, and VTT NOTE blocks or styling tags are dropped.</p></details><details class="faq-item"><summary>Which encodings are supported?</summary><p>UTF-8 is read directly. Older EUC-KR or Windows-1252 files may show broken characters — save them as UTF-8 first.</p></details></div>
+    <h3>More tools</h3>
+    <div class="chips"><a class="chip" href="pdf-to-image.html">PDF to JPG / PNG</a><a class="chip" href="image-to-pdf.html">Images to PDF</a><a class="chip" href="merge-pdf.html">Merge PDF</a><a class="chip" href="split-pdf.html">Split PDF</a><a class="chip" href="rotate-pdf.html">Rotate PDF</a><a class="chip" href="image-convert.html">Image converter</a><a class="chip" href="data-convert.html">JSON ⇄ CSV</a></div>
+  </div>
+</section><script src="assets/site.js" defer></script>
+<script src="assets/tools/subtitle-convert.js" defer></script>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <p class="footer-name">ZeroUpload</p>
+      <p class="footer-tag">PDF, image, subtitle and data tools that run inside your browser. No uploads, no accounts, no limits.</p>
+    </div>
+    <nav aria-label="Tools">
+      <p class="footer-head">Tools</p>
+      <ul><li><a href="pdf-to-image.html">PDF to JPG / PNG</a></li><li><a href="image-to-pdf.html">Images to PDF</a></li><li><a href="merge-pdf.html">Merge PDF</a></li><li><a href="split-pdf.html">Split PDF</a></li><li><a href="rotate-pdf.html">Rotate PDF</a></li><li><a href="image-convert.html">Image converter</a></li><li><a href="subtitle-convert.html">Subtitle converter</a></li><li><a href="data-convert.html">JSON ⇄ CSV</a></li></ul>
+    </nav>
+    <nav aria-label="Site">
+      <p class="footer-head">Site</p>
+      <ul><li><a href="about.html">About</a></li><li><a href="privacy.html">Privacy policy</a></li><li><a href="terms.html">Terms of use</a></li><li><a href="contact.html">Contact</a></li></ul>
+    </nav>
+  </div>
+  <div class="wrap footer-bottom">
+    <p>© 2026 ZeroUpload. All rights reserved.</p>
+    <p class="footer-claim">Files never leave your device.</p>
+  </div>
+</footer>
+</body>
+</html>

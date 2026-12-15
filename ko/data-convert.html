@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ko" data-lang="ko">
+<head>
+<meta charset="utf-8">
+<script>window.__errs=[];addEventListener("error",function(e){window.__errs.push((e.message||"error")+" @"+(e.filename||"")+":"+(e.lineno||0))});addEventListener("unhandledrejection",function(e){window.__errs.push("unhandledrejection: "+((e.reason&&e.reason.message)||e.reason))});</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>JSON → CSV, CSV → JSON 변환 — ZeroUpload</title>
+<meta name="description" content="브라우저에서 JSON을 CSV로, CSV를 JSON으로 변환합니다. 검증과 포맷팅, 쉼표·세미콜론·탭 구분자 지원. 업로드하지 않습니다.">
+<meta name="keywords" content="json csv 변환, csv json, json 변환기, csv 변환기, json 포맷, json 검증">
+<link rel="canonical" href="https://wjdtjrgus2914-sys.github.io/zeroupload/ko/data-convert.html">
+<link rel="alternate" hreflang="en" href="https://wjdtjrgus2914-sys.github.io/zeroupload/data-convert.html">
+<link rel="alternate" hreflang="fr" href="https://wjdtjrgus2914-sys.github.io/zeroupload/fr/data-convert.html">
+<link rel="alternate" hreflang="de" href="https://wjdtjrgus2914-sys.github.io/zeroupload/de/data-convert.html">
+<link rel="alternate" hreflang="ja" href="https://wjdtjrgus2914-sys.github.io/zeroupload/ja/data-convert.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://wjdtjrgus2914-sys.github.io/zeroupload/zh-hant/data-convert.html">
+<link rel="alternate" hreflang="ko" href="https://wjdtjrgus2914-sys.github.io/zeroupload/ko/data-convert.html">
+<link rel="alternate" hreflang="x-default" href="https://wjdtjrgus2914-sys.github.io/zeroupload/data-convert.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ZeroUpload">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="JSON → CSV, CSV → JSON 변환 — ZeroUpload">
+<meta property="og:description" content="브라우저에서 JSON을 CSV로, CSV를 JSON으로 변환합니다. 검증과 포맷팅, 쉼표·세미콜론·탭 구분자 지원. 업로드하지 않습니다.">
+<meta property="og:url" content="https://wjdtjrgus2914-sys.github.io/zeroupload/ko/data-convert.html">
+<meta property="og:image" content="https://wjdtjrgus2914-sys.github.io/zeroupload/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#4f46e5">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/favicon.svg">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "SoftwareApplication",
+   "name": "JSON ⇄ CSV — ZeroUpload",
+   "url": "https://wjdtjrgus2914-sys.github.io/zeroupload/ko/data-convert.html",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "Any (web browser)",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "어떤 JSON 구조를 지원하나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "객체 배열(흔한 API 응답), 단일 객체, 배열의 배열을 지원합니다. 중첩 객체는 점 표기로 펼쳐져 {\"a\":{\"b\":1}}은 a.b 열이 됩니다."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "변환 없이 검증만 할 수 있나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "됩니다. ‘포맷 및 검증’을 누르면 정리된 JSON이나 CSV 미리보기와 함께 문제가 있으면 안내가 나옵니다."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "값 안의 쉼표는 어떻게 처리되나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "구분자·따옴표·줄바꿈이 든 값은 RFC 4180에 따라 따옴표와 이스케이프로 감싸므로 Excel과 Google 스프레드시트에서도 제대로 열립니다."
+     }
+    }
+   ]
+  }
+ ]
+}</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1498809733418152" crossorigin="anonymous"></script>
+<script type="application/json" id="zu-i18n">{"reading": "파일을 읽는 중…", "rendering": "{n}페이지 중 {i}페이지 변환 중…", "ready": "준비됨", "pages": "{n}페이지", "files_selected": "{n}개 파일 선택됨", "failed": "실패: {msg}", "invalid_pdf": "이 파일을 PDF로 열 수 없습니다.", "need_file": "먼저 파일을 선택해 주세요.", "zip": "ZIP 만드는 중…", "download_start": "다운로드를 시작했습니다.", "no_avif": "이 브라우저는 AVIF로 저장할 수 없습니다. WebP나 JPG를 선택해 주세요.", "bad_range": "페이지 범위를 확인해 주세요. 1-3, 5 처럼 입력합니다.", "range_over": "이 PDF는 {n}페이지뿐입니다.", "merging": "합치는 중…", "merged": "{n}페이지 PDF를 만들었습니다.", "splitting": "나누는 중…", "rotating": "회전하는 중…", "creating": "PDF 만드는 중…", "heic_fail": "이 HEIC 이미지를 해석할 수 없습니다.", "unsupported": "지원하지 않는 파일 형식입니다.", "parse_fail": "자막 파일 형식이 아닌 것 같습니다.", "rows": "{n}행", "copied": "클립보드에 복사했습니다.", "copy_fail": "복사가 차단되었습니다. 텍스트를 직접 선택해 복사해 주세요.", "empty": "아직 변환할 내용이 없습니다. 파일을 넣거나 붙여넣어 주세요.", "converted": "{n}장 변환 완료.", "shift": "모든 시간을 {s}초 이동했습니다.", "output_ready": "결과가 아래에 준비되었습니다.", "no_entries": "이 텍스트에서 자막 항목을 찾지 못했습니다.", "json_error": "JSON 오류: {msg}", "csv_error": "CSV 오류: {msg}", "too_many_pages": "한 번에 처리할 페이지가 너무 많습니다. 범위를 줄여 주세요.", "done": "완료", "removed": "삭제했습니다.", "working": "처리 중…", "invalid_image": "이 이미지를 읽을 수 없습니다."}</script>
+</head>
+<body data-assets="../assets/" data-lang="ko" data-slug="data-convert">
+<a class="skip-link" href="#main">본문으로 건너뛰기</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="./" aria-label="ZeroUpload">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+        <rect x="3" y="3" width="26" height="26" rx="8" fill="url(#g)"/>
+        <path d="M11 20.5V11.5h4.6a4.5 4.5 0 0 1 0 9H11Z" fill="#fff" opacity=".95"/>
+        <circle cx="21" cy="20.5" r="2.2" fill="#a5f3fc"/>
+        <defs><linearGradient id="g" x1="0" y1="0" x2="32" y2="32">
+          <stop stop-color="#4f46e5"/><stop offset="1" stop-color="#06b6d4"/>
+        </linearGradient></defs>
+      </svg>
+      <span class="brand-text">ZeroUpload<span class="brand-sub">브라우저 로컬 파일 도구</span></span>
+    </a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="./">홈</a><a href="pdf-to-image.html">전체 도구</a><a href="about.html">소개</a><a href="privacy.html">개인정보</a>
+    </nav>
+    <details class="lang-switch">
+      <summary aria-label="언어"><span aria-hidden="true">🌐</span> KO</summary>
+      <ul>
+        <li><a href="../data-convert.html" hreflang="en" lang="en">English</a></li><li><a href="../fr/data-convert.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../de/data-convert.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../ja/data-convert.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="../zh-hant/data-convert.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="data-convert.html" hreflang="ko" lang="ko" aria-current="true">한국어</a></li>
+      </ul>
+    </details>
+  </div>
+</header>
+<main id="main">
+<section class="tool-hero">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="현재 위치">
+      <a href="./">ZeroUpload</a>
+      <span aria-hidden="true">/</span>
+      <span>JSON ⇄ CSV</span>
+    </nav>
+    <h1>JSON ⇄ CSV 변환</h1>
+    <p class="lead">데이터를 붙여넣으면 다른 형식으로 — 검증하고 정리해 바로 내려받습니다.</p>
+    <p class="pill pill-sm"><span class="dot" aria-hidden="true"></span>브라우저에서 실행 · 업로드 없음</p>
+  </div>
+</section>
+<section class="section section-tool">
+  <div class="wrap">
+    <div class="app" data-tool="data-convert">
+
+  <div class="dropzone dropzone-compact" id="dropzone" tabindex="0" role="button" aria-label=".json 또는 .csv 파일을 놓으세요">
+    <p class="dz-title">.json 또는 .csv 파일을 놓으세요</p>
+    <p class="dz-hint">또는 아래에 데이터를 붙여넣으세요</p>
+    <input type="file" id="fileInput" accept=".json,.csv,.tsv,.txt,application/json,text/csv" hidden>
+  </div>
+  <p class="err" id="err" role="alert" hidden></p>
+  <div class="app-panel" id="panel">
+    <div class="controls">
+      <label class="field">
+        <span>변환 형식</span>
+        <select id="target">
+          <option value="csv" selected>CSV</option>
+          <option value="json">JSON</option>
+        </select>
+      </label>
+      <label class="field">
+        <span>CSV 구분자</span>
+        <select id="delimiter">
+          <option value="," selected>쉼표 ( , )</option>
+          <option value=";">세미콜론 ( ; )</option>
+          <option value="tab">탭</option>
+        </select>
+      </label>
+      <label class="field">
+        <span>JSON 들여쓰기</span>
+        <select id="pretty">
+          <option value="2" selected>2 칸</option>
+          <option value="0">한 줄로</option>
+        </select>
+      </label>
+    </div>
+    <p class="hint">중첩 객체는 점으로 구분된 열이 되고, 배열은 쉼표로 이어진 칸이 됩니다.</p>
+    <label class="field field-block">
+      <span>입력</span>
+      <textarea id="input" rows="10" spellcheck="false" placeholder="여기에 JSON 또는 CSV를 붙여넣으세요…"></textarea>
+    </label>
+    <div class="row row-actions">
+      <button class="btn btn-primary" id="convertBtn" type="button">변환</button>
+      <button class="btn btn-ghost" id="formatBtn" type="button">포맷 및 검증</button>
+      <button class="btn btn-ghost" id="copyBtn" type="button">복사</button>
+      <button class="btn btn-ghost" id="resetBtn" type="button">처음부터</button>
+      <p class="muted" id="summary"></p>
+    </div>
+    <label class="field field-block">
+      <span>결과</span>
+      <textarea id="output" rows="10" spellcheck="false" readonly></textarea>
+    </label>
+    <div class="row row-actions">
+      <button class="btn btn-primary" id="downloadBtn" type="button" disabled>다운로드</button>
+    </div>
+  </div>
+    </div>
+    <p class="privacy-strip"><span aria-hidden="true">🔒</span> 파일은 이 탭에서만 읽고 씁니다. 파일을 받을 서버 자체가 없습니다.</p>
+  </div>
+</section>
+<section class="section section-alt">
+  <div class="wrap narrow">
+    <h2>데이터 형식 변환 방법</h2>
+    <ol class="steps"><li><span class="step-n">1</span><h3>붙여넣기 또는 파일 열기</h3><p>JSON과 CSV를 자동으로 판별합니다. 객체 배열도, 머리글 행도 됩니다.</p></li><li><span class="step-n">2</span><h3>옵션 설정</h3><p>대상 형식, CSV 구분자, JSON 들여쓰기 폭을 고르세요.</p></li><li><span class="step-n">3</span><h3>변환</h3><p>오류가 있으면 위치를 알려 주므로 원본을 고쳐 다시 변환하면 됩니다.</p></li></ol>
+  </div>
+</section>
+<section class="section">
+  <div class="wrap narrow">
+    <h2>자주 묻는 질문</h2>
+    <div class="faq"><details class="faq-item"><summary>어떤 JSON 구조를 지원하나요?</summary><p>객체 배열(흔한 API 응답), 단일 객체, 배열의 배열을 지원합니다. 중첩 객체는 점 표기로 펼쳐져 {&quot;a&quot;:{&quot;b&quot;:1}}은 a.b 열이 됩니다.</p></details><details class="faq-item"><summary>변환 없이 검증만 할 수 있나요?</summary><p>됩니다. ‘포맷 및 검증’을 누르면 정리된 JSON이나 CSV 미리보기와 함께 문제가 있으면 안내가 나옵니다.</p></details><details class="faq-item"><summary>값 안의 쉼표는 어떻게 처리되나요?</summary><p>구분자·따옴표·줄바꿈이 든 값은 RFC 4180에 따라 따옴표와 이스케이프로 감싸므로 Excel과 Google 스프레드시트에서도 제대로 열립니다.</p></details></div>
+    <h3>다른 도구</h3>
+    <div class="chips"><a class="chip" href="pdf-to-image.html">PDF → JPG / PNG</a><a class="chip" href="image-to-pdf.html">이미지 → PDF</a><a class="chip" href="merge-pdf.html">PDF 합치기</a><a class="chip" href="split-pdf.html">PDF 분할</a><a class="chip" href="rotate-pdf.html">PDF 회전</a><a class="chip" href="image-convert.html">이미지 포맷 변환</a><a class="chip" href="subtitle-convert.html">자막 변환·싱크</a></div>
+  </div>
+</section><script src="../assets/site.js" defer></script>
+<script src="../assets/tools/data-convert.js" defer></script>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <p class="footer-name">ZeroUpload</p>
+      <p class="footer-tag">PDF·이미지·자막·데이터 도구가 브라우저 안에서 실행됩니다. 업로드 없음, 가입 없음, 용량 제한 없음.</p>
+    </div>
+    <nav aria-label="도구">
+      <p class="footer-head">도구</p>
+      <ul><li><a href="pdf-to-image.html">PDF → JPG / PNG</a></li><li><a href="image-to-pdf.html">이미지 → PDF</a></li><li><a href="merge-pdf.html">PDF 합치기</a></li><li><a href="split-pdf.html">PDF 분할</a></li><li><a href="rotate-pdf.html">PDF 회전</a></li><li><a href="image-convert.html">이미지 포맷 변환</a></li><li><a href="subtitle-convert.html">자막 변환·싱크</a></li><li><a href="data-convert.html">JSON ⇄ CSV</a></li></ul>
+    </nav>
+    <nav aria-label="사이트">
+      <p class="footer-head">사이트</p>
+      <ul><li><a href="about.html">사이트 소개</a></li><li><a href="privacy.html">개인정보 처리방침</a></li><li><a href="terms.html">이용약관</a></li><li><a href="contact.html">문의</a></li></ul>
+    </nav>
+  </div>
+  <div class="wrap footer-bottom">
+    <p>© 2026 ZeroUpload. 모든 권리 보유.</p>
+    <p class="footer-claim">파일은 기기를 떠나지 않습니다.</p>
+  </div>
+</footer>
+</body>
+</html>
